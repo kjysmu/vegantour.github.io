@@ -437,6 +437,47 @@ img{max-width:100%}
 .receipt-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .receipt-actions .ok{font-size:13.5px;color:var(--pine);font-weight:600}
 
+/* ============ PHOTO SLOTS ============ */
+.shot{display:none}
+.shot.on{display:block}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot-card{
+  margin:-28px -28px 0;aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);
+  border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+}
+.shot-portrait{aspect-ratio:4/5;overflow:hidden;border-radius:var(--radius);background:var(--paper-2)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:16px}
+.shot-gal{
+  margin:0;aspect-ratio:3/2;overflow:hidden;border-radius:var(--radius);
+  background:var(--paper-2);border:1px solid var(--line);
+}
+
+/* ============ SENDING / SENT ============ */
+.hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}
+.btn[aria-busy="true"]{opacity:.72;cursor:progress}
+.sent{
+  grid-column:1/-1;margin-top:8px;border:1.5px solid var(--pine);border-radius:var(--radius);
+  background:var(--card);padding:26px;display:flex;flex-direction:column;gap:14px;
+}
+.sent[hidden]{display:none!important}
+.sent-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sent-top h3{font-size:22px;font-weight:600;display:flex;align-items:center;gap:11px}
+.sent-top code{font-size:13px;font-weight:700;color:var(--persimmon);letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.tick{width:25px;height:25px;color:var(--pine);flex:none}
+.sent p{color:var(--muted);font-size:15.5px;max-width:60ch}
+.sent p strong{color:var(--ink);font-weight:600}
+.sent details{border-top:1px solid var(--line-soft);padding-top:14px}
+.sent summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--pine);list-style:none}
+.sent summary::-webkit-details-marker{display:none}
+.sent summary::before{content:"+ ";font-weight:400}
+.sent details[open] summary::before{content:"\2212 "}
+.sent pre{
+  margin:14px 0 0;padding:16px;background:var(--paper-2);border-radius:8px;border:1px solid var(--line-soft);
+  font-family:ui-monospace,"SFMono-Regular",Menlo,monospace;font-size:12.5px;line-height:1.7;
+  color:var(--ink);white-space:pre-wrap;overflow-x:auto;
+}
+.receipt .warn{font-size:14px;color:var(--persimmon);font-weight:600;margin:0}
+
 /* ============ FOOTER ============ */
 .foot{border-top:1px solid var(--line);padding:44px 0 56px;background:var(--paper-2)}
 .foot-in{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
@@ -537,6 +578,7 @@ img{max-width:100%}
     <div class="tours">
 
       <article class="tour">
+        <div class="shot shot-card" data-shot><img src="photos/tour-palace.jpg" alt="Gyeongbokgung Palace and a Korean temple-food lunch"></div>
         <div class="tour-top">
           <div>
             <h3>Palace &amp; Temple Table</h3>
@@ -554,6 +596,7 @@ img{max-width:100%}
       </article>
 
       <article class="tour">
+        <div class="shot shot-card" data-shot><img src="photos/tour-fullday.jpg" alt="A full day across Seoul, entirely plant-based"></div>
         <div class="tour-top">
           <div>
             <span class="flag">Most booked</span>
@@ -572,6 +615,7 @@ img{max-width:100%}
       </article>
 
       <article class="tour">
+        <div class="shot shot-card" data-shot><img src="photos/tour-night.jpg" alt="The evening vegan food crawl in Yeonnam-dong"></div>
         <div class="tour-top">
           <div>
             <h3>Night Crawl: Five Tables</h3>
@@ -589,6 +633,7 @@ img{max-width:100%}
       </article>
 
       <article class="tour">
+        <div class="shot shot-card" data-shot><img src="photos/tour-custom.jpg" alt="A custom private tour of Seoul"></div>
         <div class="tour-top">
           <div>
             <h3>Build Your Own</h3>
@@ -666,6 +711,25 @@ img{max-width:100%}
         <p>Or I walk you to a bar worth staying out for, and hand you a list for the rest of your trip.</p>
       </li>
     </ol>
+  </div>
+</section>
+
+<!-- ============ GALLERY (appears once photos are added) ============ -->
+<section class="section" id="gallery" data-gallery hidden>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Photographs</p>
+      <h2>Seoul, as we walk it</h2>
+      <p>The palaces, the back lanes and the tables &mdash; roughly in the order a full day meets them.</p>
+    </div>
+    <div class="gal">
+        <figure class="shot shot-gal" data-shot><img src="photos/gallery-palace.jpg" alt="A palace courtyard in Seoul"></figure>
+        <figure class="shot shot-gal" data-shot><img src="photos/gallery-hanok.jpg" alt="A quiet hanok lane in Bukchon"></figure>
+        <figure class="shot shot-gal" data-shot><img src="photos/gallery-table.jpg" alt="A vegan Korean table laid with banchan"></figure>
+        <figure class="shot shot-gal" data-shot><img src="photos/gallery-temple.jpg" alt="A Buddhist temple-food course"></figure>
+        <figure class="shot shot-gal" data-shot><img src="photos/gallery-market.jpg" alt="A Seoul street food market"></figure>
+        <figure class="shot shot-gal" data-shot><img src="photos/gallery-city.jpg" alt="Seoul from Namsan at dusk"></figure>
+    </div>
   </div>
 </section>
 
@@ -757,7 +821,8 @@ img{max-width:100%}
 
     <div class="guide">
       <div class="guide-portrait">
-        <div class="big-mark" aria-hidden="true">만</div>
+        <div class="shot shot-portrait" data-shot data-hides="#guideMark"><img src="photos/guide.jpg" alt="Keun Manjok, your guide in Seoul"></div>
+        <div class="big-mark" id="guideMark" aria-hidden="true">만</div>
         <dl>
           <div><dt>Guide</dt><dd>Keun Manjok <span class="kr" lang="ko">큰만족</span></dd></div>
           <div><dt>Based</dt><dd>Seoul &mdash; born here, still here</dd></div>
@@ -970,9 +1035,29 @@ img{max-width:100%}
           <span class="err" data-err="f-notes"></span>
         </div>
 
+        <input class="hp" type="text" name="_honey" id="f-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
         <div class="form-actions">
-          <button class="btn btn-primary" type="submit">Prepare my request</button>
-          <p class="form-note">This builds your request below &mdash; copy it, or open it in your mail app. Nothing is sent until you do.</p>
+          <button class="btn btn-primary" type="submit" id="submitBtn">Send my request</button>
+          <p class="form-note" id="formNote">Nothing is charged and no card is asked for. You will get a written itinerary and a price first.</p>
+        </div>
+
+        <div class="sent" id="sent" hidden>
+          <div class="sent-top">
+            <h3>
+              <svg class="tick" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="11" fill="currentColor" opacity=".15"/>
+                <path d="M7 12.4l3.3 3.3L17.2 8.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Request sent
+            </h3>
+            <code id="sentRef"></code>
+          </div>
+          <p>I have it. I will reply to <strong id="sentEmail"></strong> within 24 hours &mdash; usually much sooner &mdash; with the exact stops, a price for your group and answers to anything you asked. Keep the reference above if you need to chase me.</p>
+          <details>
+            <summary>See what you sent</summary>
+            <pre id="sentBody"></pre>
+          </details>
         </div>
 
         <div class="receipt" id="receipt" hidden>
@@ -980,6 +1065,7 @@ img{max-width:100%}
             <h3>Your booking request</h3>
             <code id="ref"></code>
           </div>
+          <p class="warn" id="receiptWarn" hidden></p>
           <pre id="summary"></pre>
           <div class="receipt-actions">
             <button class="btn btn-primary btn-sm" type="button" id="copyBtn">Copy request</button>
@@ -998,7 +1084,7 @@ img{max-width:100%}
           <li>The week before, I message you with the weather plan and where to meet.</li>
         </ol>
         <div class="contact">
-          <span><strong>Email</strong> &nbsp;<a href="mailto:hello@manjoktour.com">hello@manjoktour.com</a></span>
+          <span><strong>Email</strong> &nbsp;<a href="mailto:kjysmu@gmail.com">kjysmu@gmail.com</a></span>
           <span><strong>KakaoTalk</strong> &nbsp;@manjoktour</span>
           <span><strong>Instagram</strong> &nbsp;@manjoktour</span>
           <span style="color:var(--faint);font-size:13px">Seoul is UTC+9. I answer within 24 hours, usually far sooner.</span>
@@ -1021,7 +1107,7 @@ img{max-width:100%}
         <p>Private, fully plant-based guided tours of Seoul, run by one person who eats this way himself.</p>
       </div>
       <dl>
-        <div><dt>Contact</dt><dd><a href="mailto:hello@manjoktour.com">hello@manjoktour.com</a></dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:kjysmu@gmail.com">kjysmu@gmail.com</a></dd></div>
         <div><dt>Messenger</dt><dd>KakaoTalk @manjoktour</dd></div>
       </dl>
       <dl>
@@ -1069,6 +1155,31 @@ img{max-width:100%}
   }
   track.appendChild(buildSet(false));
   track.appendChild(buildSet(true));
+
+  /* ---- photo slots: a slot only appears once its file really loads ---- */
+  (function(){
+    var slots = [].slice.call(document.querySelectorAll("[data-shot]"));
+    var settled = slots.map(function(slot){
+      var img = slot.querySelector("img");
+      return new Promise(function(resolve){
+        function show(){
+          slot.classList.add("on");
+          var h = slot.getAttribute("data-hides");
+          if (h){ var el = document.querySelector(h); if (el) el.hidden = true; }
+          resolve(true);
+        }
+        if (!img) return resolve(false);
+        if (img.complete) return (img.naturalWidth > 0) ? show() : resolve(false);
+        img.addEventListener("load", show, {once:true});
+        img.addEventListener("error", function(){ resolve(false); }, {once:true});
+      });
+    });
+    Promise.all(settled).then(function(){
+      document.querySelectorAll("[data-gallery]").forEach(function(sec){
+        if (sec.querySelectorAll(".shot.on").length > 0) sec.hidden = false;
+      });
+    });
+  })();
 
   /* ---- copy helper ---- */
   function copyText(text){
@@ -1131,7 +1242,25 @@ img{max-width:100%}
   var mailBtn  = document.getElementById("mailBtn");
   var copyBtn  = document.getElementById("copyBtn");
   var copyOk   = document.getElementById("copyOk");
-  var EMAIL    = "hello@manjoktour.com";
+  var warnEl   = document.getElementById("receiptWarn");
+  var submitBtn= document.getElementById("submitBtn");
+  var formNote = document.getElementById("formNote");
+  var sent     = document.getElementById("sent");
+  var sentRef  = document.getElementById("sentRef");
+  var sentBody = document.getElementById("sentBody");
+  var sentEmail= document.getElementById("sentEmail");
+  var honey    = document.getElementById("f-honey");
+  var EMAIL    = "kjysmu@gmail.com";
+
+  /* Delivery endpoint. Empty = the page only formats the request and lets the
+     guest copy it or open it in their mail app. Set = the request is posted
+     straight through, with the copy/mail route kept as the fallback. */
+  var FORM_ENDPOINT = "https://formsubmit.co/ajax/kjysmu@gmail.com";
+
+  if (!FORM_ENDPOINT){
+    submitBtn.textContent = "Prepare my request";
+    formNote.textContent  = "This builds your request below — copy it, or open it in your mail app. Nothing is sent until you do.";
+  }
 
   function setError(id, msg){
     var input = document.getElementById(id);
@@ -1205,6 +1334,59 @@ img{max-width:100%}
     return "MJ-" + stamp + "-" + String(Math.floor(Math.random()*9000)+1000);
   }
 
+  function showReceipt(ref, body, subject, problem){
+    sent.hidden = true;
+    refEl.textContent = ref;
+    summary.textContent = body;
+    if (problem){
+      warnEl.textContent = "I could not send that automatically — copy it below, or open it in your mail app. It reaches me either way.";
+      warnEl.hidden = false;
+    } else {
+      warnEl.hidden = true;
+    }
+    mailBtn.href = "mailto:" + EMAIL +
+                   "?subject=" + encodeURIComponent(subject) +
+                   "&body=" + encodeURIComponent(body);
+    receipt.hidden = false;
+    receipt.scrollIntoView({behavior: "smooth", block: "center"});
+  }
+
+  function showSent(ref, body){
+    receipt.hidden = true;
+    sentRef.textContent  = ref;
+    sentBody.textContent = body;
+    sentEmail.textContent = document.getElementById("f-email").value.trim();
+    sent.hidden = false;
+    sent.scrollIntoView({behavior: "smooth", block: "center"});
+  }
+
+  function setSending(on){
+    submitBtn.disabled = on;
+    submitBtn.setAttribute("aria-busy", on ? "true" : "false");
+    submitBtn.textContent = on ? "Sending…" : "Send my request";
+  }
+
+  function payload(ref, body, subject){
+    var v = function(id){ return document.getElementById(id).value.trim(); };
+    return {
+      _subject:  subject,
+      _template: "table",
+      _captcha:  "false",
+      _replyto:  v("f-email"),
+      Reference: ref,
+      Name:      v("f-name"),
+      Email:     v("f-email"),
+      Tour:      v("f-tour"),
+      Date:      prettyDate(v("f-date")),
+      Backup:    v("f-alt") ? prettyDate(v("f-alt")) : "—",
+      Guests:    v("f-guests"),
+      Diet:      v("f-diet"),
+      Staying:   v("f-stay") || "—",
+      Notes:     v("f-notes") || "—",
+      Summary:   body
+    };
+  }
+
   form.addEventListener("submit", function(e){
     e.preventDefault();
     copyOk.hidden = true;
@@ -1214,20 +1396,35 @@ img{max-width:100%}
       if (bad) bad.focus();
       return;
     }
+    if (honey && honey.value) return;   /* bot filled the hidden field */
 
-    var ref  = makeRef();
-    var body = buildSummary() + "\n\nReference: " + ref;
-
-    refEl.textContent = ref;
-    summary.textContent = body;
-    receipt.hidden = false;
-
+    var ref     = makeRef();
+    var body    = buildSummary() + "\n\nReference: " + ref;
     var subject = "Booking request " + ref + " — " + document.getElementById("f-tour").value;
-    mailBtn.href = "mailto:" + EMAIL +
-                   "?subject=" + encodeURIComponent(subject) +
-                   "&body=" + encodeURIComponent(body);
 
-    receipt.scrollIntoView({behavior: "smooth", block: "center"});
+    if (!FORM_ENDPOINT){ showReceipt(ref, body, subject); return; }
+
+    setSending(true);
+    fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload(ref, body, subject))
+    })
+    .then(function(res){
+      return res.json().catch(function(){ return {}; }).then(function(data){
+        var ok = res.ok && (data.success === undefined || String(data.success) === "true");
+        if (!ok) throw new Error(data.message || ("HTTP " + res.status));
+        return data;
+      });
+    })
+    .then(function(){
+      setSending(false);
+      showSent(ref, body);
+    })
+    .catch(function(err){
+      setSending(false);
+      showReceipt(ref, body, subject, err);
+    });
   });
 
   copyBtn.addEventListener("click", function(){
