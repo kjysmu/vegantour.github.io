@@ -62,6 +62,78 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is everything really vegan, or “vegan-friendly”?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Everything I serve you is vegan. Some of the restaurants we sit in are fully vegan kitchens; a few are ordinary Korean restaurants where I’ve worked out exactly what can be made without stock, egg or jeotgal, and where the chef knows me. In the second case I order for the table and confirm it with the kitchen in Korean before anything is cooked."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I have allergies as well — nuts, gluten, soy.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tell me in the booking form and I’ll build the route around them. Soy is the hard one in Korean food and it takes some planning, but it’s very doable. Gluten-free is straightforward: rice is the staple, and several of the vegan bakeries do gluten-free lines. I’d rather know two weeks ahead than on the morning, but I’ve fixed worse on the day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Half my group isn’t vegan. Does that work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and it’s more than half my bookings. The restaurants we visit are good enough that nobody feels they’re being made to eat someone else’s diet — that’s the whole point of picking them carefully. If your non-vegan travellers want a Korean BBQ night too, I’ll tell you where to go and how to order."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if it rains?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We go anyway, with a rerouted day: covered markets, hanok cafés, museums, underground shopping streets, and a longer lunch. Seoul in the rain is better than most cities in the sun. If a typhoon warning is issued, we reschedule or I refund you in full."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I pay, and when?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send the request below and I’ll reply with a confirmed itinerary and a payment link. A 30% deposit holds the date; the rest is due on the day, in cash or by transfer. Cancel more than 72 hours ahead and the deposit is returned in full."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are children welcome?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Very. Under-6s go free, 7–12 at half price, and the pace changes to suit them: fewer stops, more park, and I’ll steer the food towards things children actually eat. Strollers are fine on every route except the steepest Bukchon lanes, which we can skip."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you take a bigger group?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The walking tours cap at six because past that I can’t hear everyone’s questions and restaurants can’t seat us together. For 8–15 people I’ll bring in a second guide I trust and we split, then meet for meals. Ask and I’ll quote it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you run tours outside Seoul?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Day trips to the DMZ, Suwon’s fortress and Gangwon temple stays, yes — all under Build Your Own . Multi-city trips to Busan or Jeonju I’ll plan for you and hand over to people I know there, rather than pretending I know those cities as well as this one."
+      }
+    }
+  ]
+}
+</script>
 
 <style>
   :root{color-scheme:light dark}
@@ -71,10 +143,9 @@
 </style>
 </head>
 <body>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&amp;family=Karla:wght@400;500;600;700&amp;family=Gowun+Dodum&amp;display=swap">
-
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&amp;family=Karla:wght@400;500;600;700&amp;family=Gowun+Dodum&amp;display=swap" rel="stylesheet"/>
 <style>
 /* ============ TOKENS ============ */
 :root{
@@ -95,6 +166,10 @@
   --shadow:0 1px 2px rgba(21,39,27,.05);
   --radius:10px;
   --maxw:1120px;
+  --art-sky:#E4EDD6; --art-sun:#F2C877; --art-far:#C2D9AC; --art-mid:#5E9A5E; --art-near:#2C6B41;
+  --art-arc:#9BC96A; --art-night:#16232B; --art-nightfar:#1E3038; --art-nightground:#101A20;
+  --art-glow:#E8A33C; --art-awning:#C4502B; --art-moon:#E9F0DC; --art-stall:#2A3F45; --art-steam:#D8E6C6;
+  --map-ground:#E9EEE0; --map-hill:#CFE0B8; --map-water:#B4D2DB; --map-dot:#8FA192; --map-label:#5E6F60;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
@@ -113,6 +188,10 @@
     --line:#293425;
     --line-soft:#202B1F;
     --shadow:0 1px 2px rgba(0,0,0,.3);
+    --art-sky:#16211A; --art-sun:#C98A3A; --art-far:#22321F; --art-mid:#3C6242; --art-near:#6BB782;
+    --art-arc:#3E5A3A; --art-night:#0C1418; --art-nightfar:#152128; --art-nightground:#080E12;
+    --art-glow:#D98F33; --art-awning:#A84526; --art-moon:#B9C9AC; --art-stall:#1A2A30; --art-steam:#4E6A52;
+    --map-ground:#141C16; --map-hill:#1F2E1D; --map-water:#1C3138; --map-dot:#5D6E5C; --map-label:#8B9A89;
   }
 }
 :root[data-theme="dark"]{
@@ -131,6 +210,10 @@
   --line:#293425;
   --line-soft:#202B1F;
   --shadow:0 1px 2px rgba(0,0,0,.3);
+  --art-sky:#16211A; --art-sun:#C98A3A; --art-far:#22321F; --art-mid:#3C6242; --art-near:#6BB782;
+  --art-arc:#3E5A3A; --art-night:#0C1418; --art-nightfar:#152128; --art-nightground:#080E12;
+  --art-glow:#D98F33; --art-awning:#A84526; --art-moon:#B9C9AC; --art-stall:#1A2A30; --art-steam:#4E6A52;
+  --map-ground:#141C16; --map-hill:#1F2E1D; --map-water:#1C3138; --map-dot:#5D6E5C; --map-label:#8B9A89;
 }
 
 /* ============ BASE ============ */
@@ -178,6 +261,16 @@ img{max-width:100%}
   .section-head .eyebrow,.section-head h2,.section-head p{grid-column:1;grid-row:auto;padding-bottom:0}
 }
 .tint{background:var(--paper-2)}
+
+/* ---- Korean sets larger and needs more leading than the Latin ---- */
+html[lang="ko"] .hero h1{font-size:clamp(31px,5.1vw,53px);line-height:1.2;letter-spacing:-.01em}
+html[lang="ko"] .section-head h2{font-size:clamp(24px,3.5vw,36px);line-height:1.26}
+html[lang="ko"] .tour h3,html[lang="ko"] .hood h3{font-size:21px;line-height:1.35}
+html[lang="ko"] .hero-card h3,html[lang="ko"] .aside h3,html[lang="ko"] .incl-col h3{line-height:1.4}
+html[lang="ko"] .guide-body .pull{font-size:21px;line-height:1.55}
+html[lang="ko"] .rail h4{font-size:17.5px;line-height:1.4}
+html[lang="ko"] .faq summary{line-height:1.45}
+html[lang="ko"] .brand-name{font-family:"Fraunces",serif}
 
 /* ============ BUTTONS ============ */
 .btn{
@@ -437,6 +530,94 @@ img{max-width:100%}
 .receipt-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .receipt-actions .ok{font-size:13.5px;color:var(--pine);font-weight:600}
 
+/* ============ ARTWORK ============ */
+.art{aspect-ratio:16/10;overflow:hidden;background:var(--art-sky);
+  margin:-28px -28px 0;border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0}
+.art[hidden]{display:none!important}
+.art-svg{display:block;width:100%;height:100%}
+
+/* ============ ROUTE MAP ============ */
+.map-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.map-btn{
+  font-family:inherit;font-size:14px;font-weight:600;padding:10px 15px;border-radius:8px;cursor:pointer;
+  background:var(--card);color:var(--ink);border:1px solid var(--line);
+  display:flex;gap:8px;align-items:baseline;transition:border-color .15s ease,background .15s ease;
+}
+.map-btn small{font-weight:500;color:var(--faint);font-size:12px}
+.map-btn:hover{border-color:var(--pine)}
+.map-btn[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:#fff}
+.map-btn[aria-pressed="true"] small{color:rgba(255,255,255,.78)}
+:root[data-theme="dark"] .map-btn[aria-pressed="true"],
+:root[data-theme="dark"] .map-btn[aria-pressed="true"] small{color:#0F1611}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .map-btn[aria-pressed="true"],
+  :root:not([data-theme="light"]) .map-btn[aria-pressed="true"] small{color:#0F1611}
+}
+.map-frame{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--map-ground)}
+.map-svg{display:block;width:100%;height:auto}
+.map-places .pl circle{fill:var(--map-dot)}
+.map-places .pl text{fill:var(--map-label);font-family:"Karla",sans-serif;font-size:13px;font-weight:600}
+.map-water-label{fill:var(--map-label);opacity:.85;font-family:"Karla",sans-serif;font-size:12px;
+  font-weight:700;letter-spacing:.22em;text-anchor:middle}
+.route{display:none}
+.route.on{display:inline}
+.route .route-line{stroke:var(--persimmon);stroke-width:4}
+.route .stop circle{fill:var(--persimmon)}
+.route .stop text{fill:#fff;font-family:"Karla",sans-serif;font-size:12px;font-weight:700}
+:root[data-theme="dark"] .route .stop text{fill:#1A0E08}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .route .stop text{fill:#1A0E08}}
+.map-note{margin-top:14px;font-size:14.5px;color:var(--muted);max-width:70ch}
+.map-note b{color:var(--ink);font-weight:600}
+
+.lang{
+  font-family:inherit;font-size:13px;font-weight:700;letter-spacing:.04em;
+  padding:9px 13px;border-radius:8px;cursor:pointer;flex:none;
+  background:transparent;color:var(--muted);border:1px solid var(--line);
+  transition:color .15s ease,border-color .15s ease;
+}
+.lang:hover{color:var(--pine);border-color:var(--pine)}
+@media (max-width:700px){.nav .nav-book{display:none}}
+
+/* ============ MOBILE NAV ============ */
+.nav-toggle{
+  display:none;width:40px;height:40px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);cursor:pointer;padding:0;
+  flex-direction:column;align-items:center;justify-content:center;gap:4px;flex:none;
+}
+.nav-toggle span{display:block;width:17px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s ease,opacity .15s ease}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-panel{
+  border-top:1px solid var(--line-soft);background:var(--paper);
+  padding:10px 24px 18px;display:flex;flex-direction:column;
+}
+.nav-panel[hidden]{display:none}
+.nav-panel a{
+  color:var(--ink);text-decoration:none;font-size:16px;font-weight:600;
+  padding:13px 0;border-bottom:1px solid var(--line-soft);
+}
+.nav-panel a:last-child{border-bottom:0}
+@media (max-width:880px){.nav-toggle{display:flex}}
+
+/* ============ MOBILE BOOKING BAR ============ */
+.mobile-bar{
+  display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;
+  align-items:center;justify-content:space-between;gap:14px;
+  padding:11px 18px calc(11px + env(safe-area-inset-bottom,0px));
+  background:var(--card);border-top:1px solid var(--line);
+  box-shadow:0 -2px 14px rgba(21,39,27,.08);
+  transform:translateY(0);transition:transform .22s ease;
+}
+.mobile-bar.away{transform:translateY(120%)}
+.mobile-bar p{font-size:13px;color:var(--muted);line-height:1.35;max-width:19ch}
+.mobile-bar p b{display:block;color:var(--ink);font-weight:700;font-size:14px}
+@media (max-width:700px){
+  .mobile-bar{display:flex}
+  body{padding-bottom:74px}
+}
+@media (prefers-reduced-motion:reduce){.mobile-bar{transition:none}}
+
 /* ============ PHOTO SLOTS ============ */
 .shot{display:none}
 .shot.on{display:block}
@@ -489,641 +670,633 @@ img{max-width:100%}
 .foot-legal{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);display:flex;flex-wrap:wrap;gap:6px 20px}
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 </style>
-
 <nav class="nav">
-  <div class="nav-in">
-    <a class="brand" href="#top">
-      <span class="mark" aria-hidden="true">만</span>
-      <span>
-        <span class="brand-name">Manjok Tour</span>
-        <span class="brand-sub">Vegan Seoul</span>
-      </span>
-    </a>
-    <div class="nav-links">
-      <a href="#tours">Tours</a>
-      <a href="#day">A day out</a>
-      <a href="#eat">Where we eat</a>
-      <a href="#guide">Your guide</a>
-      <a href="#faq">FAQ</a>
-    </div>
-    <a class="btn btn-primary btn-sm" href="#book">Book a tour</a>
-  </div>
+<div class="nav-in">
+<a class="brand" href="#top">
+<span aria-hidden="true" class="mark">만</span>
+<span>
+<span class="brand-name">Manjok Tour</span>
+<span class="brand-sub">Vegan Seoul</span>
+</span>
+</a>
+<div class="nav-links">
+<a data-i18n="n01" href="#tours">Tours</a>
+<a data-i18n="n02" href="#map">Where they go</a>
+<a data-i18n="n03" href="#day">A day out</a>
+<a data-i18n="n04" href="#eat">Where we eat</a>
+<a data-i18n="n05" href="#guide">Your guide</a>
+<a data-i18n="n06" href="#faq">FAQ</a>
+</div>
+<button class="lang" id="langBtn" type="button">한국어</button>
+<a class="btn btn-primary btn-sm nav-book" data-i18n="b01" href="#book">Book a tour</a>
+<button aria-controls="navPanel" aria-expanded="false" class="nav-toggle" id="navToggle" type="button">
+<span></span><span></span><span></span>
+<span class="sr" data-i18n="b90">Menu</span>
+</button>
+</div>
+<div class="nav-panel" hidden="" id="navPanel">
+<a data-i18n="n07" href="#tours">Tours</a>
+<a data-i18n="n08" href="#map">Where they go</a>
+<a data-i18n="n09" href="#day">A day out</a>
+<a data-i18n="n10" href="#eat">Where we eat</a>
+<a data-i18n="n11" href="#guide">Your guide</a>
+<a data-i18n="n12" href="#faq">FAQ</a>
+</div>
 </nav>
-
+<div class="mobile-bar" id="mobileBar">
+<p data-i18n="t001"><b>Small groups, all vegan</b>Nothing charged to enquire</p>
+<a class="btn btn-primary btn-sm" data-i18n="b02" href="#book">Book a tour</a>
+</div>
 <header class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">Private vegan tours &middot; Seoul</p>
-      <h1>
-        You were told Korea<br>is hard for vegans.
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow" data-i18n="t002">Private vegan tours · Seoul</p>
+<h1 data-i18n="t003">
+        You were told Korea<br/>is hard for vegans.
         <span class="turn">
           It’s only hard alone.
-          <svg class="squig" viewBox="0 0 320 13" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M2 9 C 40 2, 62 12, 100 6 S 168 1, 206 8 S 278 3, 318 6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
-          </svg>
-        </span>
-      </h1>
-      <p class="hero-lede">
-        I’m <strong>Keun Manjok</strong> &mdash; a Seoul guide who happens to be vegan, walking small groups
+          <svg aria-hidden="true" class="squig" preserveaspectratio="none" viewbox="0 0 320 13">
+<path d="M2 9 C 40 2, 62 12, 100 6 S 168 1, 206 8 S 278 3, 318 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+</span>
+</h1>
+<p class="hero-lede" data-i18n="t004">
+        I’m <strong>Keun Manjok</strong> — a Seoul guide who happens to be vegan, walking small groups
         through the palaces and hanok back lanes and then sitting them down at the tables that will
         <strong>actually feed them</strong>. Temple food across from Jogyesa. Vegan jajangmyeon in Itaewon.
         Croissants in Ikseondong. All in English, and I do the asking about broth.
       </p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#book">Book a tour</a>
-        <a class="btn btn-ghost" href="#tours">See the four tours</a>
-      </div>
-      <ul class="trust">
-        <li>100% plant-based</li>
-        <li>Max 6 guests</li>
-        <li>In English</li>
-        <li>Allergy-aware</li>
-        <li>Free cancellation to 72h</li>
-      </ul>
-    </div>
-
-    <aside class="hero-card">
-      <h3>Four things that hide in “vegetarian”</h3>
-      <span class="kr" lang="ko">한국 음식에 숨어 있는 것들</span>
-      <ul class="watch">
-        <li><span class="term" lang="ko">육수 <span class="sr">yuksu</span></span><span class="why">Anchovy or beef stock. It’s in the soup, the stew, the noodle broth &mdash; including most things labelled vegetable.</span></li>
-        <li><span class="term" lang="ko">젓갈</span><span class="why">Salted fermented shrimp or anchovy. It’s in nearly all kimchi, which arrives at your table for free.</span></li>
-        <li><span class="term" lang="ko">어묵</span><span class="why">Fish cake. Standard in tteokbokki, and the default skewer at every street stall.</span></li>
-        <li><span class="term" lang="ko">지단</span><span class="why">Egg garnish. Sliced over bibimbap and naengmyeon without ever appearing on the menu.</span></li>
-      </ul>
-      <footer>This is the list I check on your behalf, at every table, before anything is ordered.</footer>
-    </aside>
-  </div>
-
-  <div class="marquee-block">
-    <div class="wrap"><p class="eyebrow">Some of the tables on the route</p></div>
-    <div class="marquee">
-      <div class="marquee-track" id="marqueeTrack"></div>
-    </div>
-  </div>
+<div class="hero-cta">
+<a class="btn btn-primary" data-i18n="b03" href="#book">Book a tour</a>
+<a class="btn btn-ghost" data-i18n="b04" href="#tours">See the four tours</a>
+</div>
+<ul class="trust">
+<li data-i18n="t005">100% plant-based</li>
+<li data-i18n="t006">Max 6 guests</li>
+<li data-i18n="t007">In English</li>
+<li data-i18n="t008">Allergy-aware</li>
+<li data-i18n="t009">Free cancellation to 72h</li>
+</ul>
+</div>
+<aside class="hero-card">
+<h3 data-i18n="t010">Four things that hide in “vegetarian”</h3>
+<span class="kr" lang="ko">한국 음식에 숨어 있는 것들</span>
+<ul class="watch">
+<li data-i18n="t011"><span class="term" lang="ko">육수 <span class="sr">yuksu</span></span><span class="why">Anchovy or beef stock. It’s in the soup, the stew, the noodle broth — including most things labelled vegetable.</span></li>
+<li data-i18n="t012"><span class="term" lang="ko">젓갈</span><span class="why">Salted fermented shrimp or anchovy. It’s in nearly all kimchi, which arrives at your table for free.</span></li>
+<li data-i18n="t013"><span class="term" lang="ko">어묵</span><span class="why">Fish cake. Standard in tteokbokki, and the default skewer at every street stall.</span></li>
+<li data-i18n="t014"><span class="term" lang="ko">지단</span><span class="why">Egg garnish. Sliced over bibimbap and naengmyeon without ever appearing on the menu.</span></li>
+</ul>
+<footer data-i18n="x01">This is the list I check on your behalf, at every table, before anything is ordered.</footer>
+</aside>
+</div>
+<div class="marquee-block">
+<div class="wrap"><p class="eyebrow" data-i18n="t015">Some of the tables on the route</p></div>
+<div class="marquee">
+<div class="marquee-track" id="marqueeTrack"></div>
+</div>
+</div>
 </header>
-
 <main>
-
 <!-- ============ TOURS ============ -->
 <section class="section" id="tours">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">The tours</p>
-      <h2>Four ways to spend a day</h2>
-      <p>Small groups only, so the pace is yours. Every route below runs on request, most days of the week,
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t016">The tours</p>
+<h2 data-i18n="t017">Four ways to spend a day</h2>
+<p data-i18n="t018">Small groups only, so the pace is yours. Every route below runs on request, most days of the week,
         and every one of them can bend around a nap, a rainstorm or a kid who has had enough.</p>
-    </div>
-
-    <div class="tours">
-
-      <article class="tour">
-        <div class="shot shot-card" data-shot><img src="photos/tour-palace.jpg" alt="Gyeongbokgung Palace and a Korean temple-food lunch"></div>
-        <div class="tour-top">
-          <div>
-            <h3>Palace &amp; Temple Table</h3>
-            <div class="tour-meta"><span>Half day</span><span>5 hours</span><span>2&ndash;6 guests</span><span>Mornings</span></div>
-          </div>
-          <div class="price"><b>₩120,000</b><small>per person</small></div>
-        </div>
-        <p>The oldest, quietest version of Seoul, ending at a temple-food course &mdash; the country’s original
+</div>
+<div class="tours">
+<article class="tour">
+<div class="art" id="art-palace"><svg class="art-svg" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><title>An illustration of palace rooflines at sunrise</title><rect fill="var(--art-sky)" height="250" width="400"></rect><circle cx="292" cy="104" fill="var(--art-sun)" r="46"></circle><path d="M0,150 C60,132 96,140 140,134 C196,126 232,142 288,136 C332,131 366,142 400,136 L400,250 L0,250 Z" fill="var(--art-far)"></path><path d="M16.0,140.0 C29.4,151.0 58.9,151.0 83.0,151.0 C107.1,151.0 136.6,151.0 150.0,140.0 L133.0,108.0 L33.0,108.0 Z" fill="var(--art-mid)"></path><rect fill="var(--art-mid)" height="38.0" width="7" x="40.0" y="140.0"></rect><rect fill="var(--art-mid)" height="38.0" width="7" x="67.0" y="140.0"></rect><rect fill="var(--art-mid)" height="38.0" width="7" x="94.0" y="140.0"></rect><rect fill="var(--art-mid)" height="38.0" width="7" x="121.0" y="140.0"></rect><path d="M114.0,182.0 C141.6,197.0 202.3,197.0 252.0,197.0 C301.7,197.0 362.4,197.0 390.0,182.0 L358.0,140.0 L146.0,140.0 Z" fill="var(--art-near)"></path><rect fill="var(--art-near)" height="54.0" width="10" x="146.0" y="182.0"></rect><rect fill="var(--art-near)" height="54.0" width="10" x="186.4" y="182.0"></rect><rect fill="var(--art-near)" height="54.0" width="10" x="226.8" y="182.0"></rect><rect fill="var(--art-near)" height="54.0" width="10" x="267.2" y="182.0"></rect><rect fill="var(--art-near)" height="54.0" width="10" x="307.6" y="182.0"></rect><rect fill="var(--art-near)" height="54.0" width="10" x="348.0" y="182.0"></rect><rect fill="var(--art-near)" height="9" rx="2" width="284" x="110" y="232"></rect><rect fill="var(--art-near)" height="9" width="400" x="0" y="241"></rect></svg></div>
+<div class="shot shot-card" data-hides="#art-palace" data-shot=""><img alt="Gyeongbokgung Palace and a Korean temple-food lunch" src="photos/tour-palace.jpg"/></div>
+<div class="tour-top">
+<div>
+<h3 data-i18n="t019">Palace &amp; Temple Table</h3>
+<div class="tour-meta"><span data-i18n="t020">Half day</span><span data-i18n="t021">5 hours</span><span data-i18n="t022">2–6 guests</span><span data-i18n="t023">Mornings</span></div>
+</div>
+<div class="price"><b>₩120,000</b><small data-i18n="t024">per person</small></div>
+</div>
+<p data-i18n="t025">The oldest, quietest version of Seoul, ending at a temple-food course — the country’s original
           vegan cuisine, worked out by Buddhist monks over about fifteen centuries.</p>
-        <ul class="chips">
-          <li>Gyeongbokgung Palace</li><li>Guard changing</li><li>Bukchon back lanes</li>
-          <li>Jogyesa Temple</li><li>Temple-food lunch</li><li>Insadong tea house</li>
-        </ul>
-        <div class="tour-foot"><a class="btn btn-quiet" href="#book" data-pick="Palace &amp; Temple Table — half day">Book this tour</a></div>
-      </article>
-
-      <article class="tour">
-        <div class="shot shot-card" data-shot><img src="photos/tour-fullday.jpg" alt="A full day across Seoul, entirely plant-based"></div>
-        <div class="tour-top">
-          <div>
-            <span class="flag">Most booked</span>
-            <h3>Seoul, Fully Plant-Based</h3>
-            <div class="tour-meta"><span>Full day</span><span>9&ndash;10 hours</span><span>2&ndash;6 guests</span><span>Two meals</span></div>
-          </div>
-          <div class="price"><b>₩230,000</b><small>per person</small></div>
-        </div>
-        <p>One day, the whole city, three meals deep. If you only have a single free day in Seoul and you
+<ul class="chips">
+<li data-i18n="t026">Gyeongbokgung Palace</li><li data-i18n="t027">Guard changing</li><li data-i18n="t028">Bukchon back lanes</li>
+<li data-i18n="t029">Jogyesa Temple</li><li data-i18n="t030">Temple-food lunch</li><li data-i18n="t031">Insadong tea house</li>
+</ul>
+<div class="tour-foot"><a class="btn btn-quiet" data-i18n="b06" data-pick="Palace &amp; Temple Table — half day" href="#book">Book this tour</a></div>
+</article>
+<article class="tour">
+<div class="art" id="art-fullday"><svg class="art-svg" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><title>An illustration of a full day across Seoul, from palace to Namsan</title><rect fill="var(--art-sky)" height="250" width="400"></rect><path d="M26,200 A178,178 0 0 1 374,200" fill="none" stroke="var(--art-arc)" stroke-dasharray="1 9" stroke-linecap="round" stroke-width="2"></path><circle cx="200" cy="26" fill="var(--art-sun)" r="16"></circle><path d="M0,176 C48,158 92,170 132,164 C186,156 222,174 268,166 C316,158 358,174 400,166 L400,250 L0,250 Z" fill="var(--art-far)"></path><path d="M268,226 C296,176 318,146 344,146 C370,146 388,180 400,226 Z" fill="var(--art-mid)"></path><rect fill="var(--art-mid)" height="60" width="6" x="341" y="88"></rect><path d="M335,104 L353,104 L350,120 L338,120 Z" fill="var(--art-mid)"></path><circle cx="344" cy="84" fill="var(--art-sun)" r="4"></circle><path d="M4.0,174.0 C16.6,185.0 44.3,185.0 67.0,185.0 C89.7,185.0 117.4,185.0 130.0,174.0 L113.0,146.0 L21.0,146.0 Z" fill="var(--art-mid)"></path><rect fill="var(--art-mid)" height="36.0" width="7" x="24.0" y="174.0"></rect><rect fill="var(--art-mid)" height="36.0" width="7" x="51.0" y="174.0"></rect><rect fill="var(--art-mid)" height="36.0" width="7" x="78.0" y="174.0"></rect><rect fill="var(--art-mid)" height="36.0" width="7" x="105.0" y="174.0"></rect><path d="M196.0,204.0 C205.6,212.0 226.7,212.0 244.0,212.0 C261.3,212.0 282.4,212.0 292.0,204.0 L280.0,186.0 L208.0,186.0 Z" fill="var(--art-mid)"></path><rect fill="var(--art-mid)" height="22" width="64" x="212" y="204"></rect><path d="M104.0,192.0 C116.0,202.0 142.4,202.0 164.0,202.0 C185.6,202.0 212.0,202.0 224.0,192.0 L210.0,170.0 L118.0,170.0 Z" fill="var(--art-near)"></path><rect fill="var(--art-near)" height="34" width="84" x="122" y="192"></rect><path d="M180.0,212.0 C190.4,220.0 213.3,220.0 232.0,220.0 C250.7,220.0 273.6,220.0 284.0,212.0 L272.0,196.0 L192.0,196.0 Z" fill="var(--art-near)"></path><rect fill="var(--art-near)" height="14" width="72" x="196" y="212"></rect><rect fill="var(--art-near)" height="24" width="400" x="0" y="226"></rect></svg></div>
+<div class="shot shot-card" data-hides="#art-fullday" data-shot=""><img alt="A full day across Seoul, entirely plant-based" src="photos/tour-fullday.jpg"/></div>
+<div class="tour-top">
+<div>
+<span class="flag" data-i18n="t032">Most booked</span>
+<h3 data-i18n="t033">Seoul, Fully Plant-Based</h3>
+<div class="tour-meta"><span data-i18n="t034">Full day</span><span data-i18n="t035">9–10 hours</span><span data-i18n="t036">2–6 guests</span><span data-i18n="t037">Two meals</span></div>
+</div>
+<div class="price"><b>₩230,000</b><small data-i18n="t038">per person</small></div>
+</div>
+<p data-i18n="t039">One day, the whole city, three meals deep. If you only have a single free day in Seoul and you
           want it to count, this is the one I’d pick for you.</p>
-        <ul class="chips">
-          <li>Palace morning</li><li>Vegan Korean lunch</li><li>Ikseondong alleys</li>
-          <li>Cheonggyecheon</li><li>Namsan at sunset</li><li>Itaewon dinner</li>
-        </ul>
-        <div class="tour-foot"><a class="btn btn-quiet" href="#book" data-pick="Seoul, Fully Plant-Based — full day">Book this tour</a></div>
-      </article>
-
-      <article class="tour">
-        <div class="shot shot-card" data-shot><img src="photos/tour-night.jpg" alt="The evening vegan food crawl in Yeonnam-dong"></div>
-        <div class="tour-top">
-          <div>
-            <h3>Night Crawl: Five Tables</h3>
-            <div class="tour-meta"><span>Evening</span><span>4 hours</span><span>2&ndash;8 guests</span><span>Food included</span></div>
-          </div>
-          <div class="price"><b>₩135,000</b><small>per person</small></div>
-        </div>
-        <p>Five stops between Yeonnam-dong and Hongdae, all of it vegan, none of it a compromise. You eat
+<ul class="chips">
+<li data-i18n="t040">Palace morning</li><li data-i18n="t041">Vegan Korean lunch</li><li data-i18n="t042">Ikseondong alleys</li>
+<li data-i18n="t043">Cheonggyecheon</li><li data-i18n="t044">Namsan at sunset</li><li data-i18n="t045">Itaewon dinner</li>
+</ul>
+<div class="tour-foot"><a class="btn btn-quiet" data-i18n="b07" data-pick="Seoul, Fully Plant-Based — full day" href="#book">Book this tour</a></div>
+</article>
+<article class="tour">
+<div class="art" id="art-night"><svg class="art-svg" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><title>An illustration of lit food stalls on a Seoul street at night</title><rect fill="var(--art-night)" height="250" width="400"></rect><circle cx="330" cy="52" fill="var(--art-moon)" r="22"></circle><circle cx="64" cy="40" fill="var(--art-moon)" opacity=".5" r="1.6"></circle><circle cx="108" cy="66" fill="var(--art-moon)" opacity=".5" r="1.1"></circle><circle cx="158" cy="32" fill="var(--art-moon)" opacity=".5" r="1.4"></circle><circle cx="212" cy="58" fill="var(--art-moon)" opacity=".5" r="1"></circle><circle cx="258" cy="36" fill="var(--art-moon)" opacity=".5" r="1.3"></circle><circle cx="288" cy="80" fill="var(--art-moon)" opacity=".5" r="1"></circle><circle cx="372" cy="96" fill="var(--art-moon)" opacity=".5" r="1.2"></circle><circle cx="36" cy="88" fill="var(--art-moon)" opacity=".5" r="1"></circle><path d="M0,150 L0,250 L400,250 L400,142 L352,142 L352,160 L296,160 L296,138 L232,138 L232,158 L168,158 L168,144 L104,144 L104,162 L48,162 L48,150 Z" fill="var(--art-nightfar)"></path><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="20" y="168"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="34" y="168"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="62" y="176"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="120" y="158"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="134" y="158"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="190" y="172"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="248" y="152"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="262" y="152"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="316" y="174"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="366" y="156"></rect><rect fill="var(--art-glow)" height="9" opacity=".75" rx="1" width="7" x="380" y="156"></rect><rect fill="var(--art-stall)" height="34" rx="2" width="104" x="24" y="200"></rect><rect fill="var(--art-awning)" height="11" rx="3" width="116" x="18" y="190"></rect><rect fill="var(--art-glow)" height="16" opacity=".85" rx="2" width="80" x="36" y="206"></rect><rect fill="var(--art-stall)" height="26" width="3" x="20" y="168"></rect><rect fill="var(--art-stall)" height="26" width="3" x="129" y="168"></rect><path d="M55,188 c-5,-10 6,-14 1,-24 c-4,-9 5,-13 1,-21" fill="none" opacity=".42" stroke="var(--art-steam)" stroke-linecap="round" stroke-width="1.8"></path><path d="M88,188 c-5,-10 6,-14 1,-24 c-4,-9 5,-13 1,-21" fill="none" opacity=".42" stroke="var(--art-steam)" stroke-linecap="round" stroke-width="1.8"></path><rect fill="var(--art-stall)" height="34" rx="2" width="110" x="150" y="200"></rect><rect fill="var(--art-awning)" height="11" rx="3" width="122" x="144" y="190"></rect><rect fill="var(--art-glow)" height="16" opacity=".85" rx="2" width="86" x="162" y="206"></rect><rect fill="var(--art-stall)" height="26" width="3" x="146" y="168"></rect><rect fill="var(--art-stall)" height="26" width="3" x="261" y="168"></rect><path d="M183,188 c-5,-10 6,-14 1,-24 c-4,-9 5,-13 1,-21" fill="none" opacity=".42" stroke="var(--art-steam)" stroke-linecap="round" stroke-width="1.8"></path><path d="M218,188 c-5,-10 6,-14 1,-24 c-4,-9 5,-13 1,-21" fill="none" opacity=".42" stroke="var(--art-steam)" stroke-linecap="round" stroke-width="1.8"></path><rect fill="var(--art-stall)" height="34" rx="2" width="96" x="282" y="200"></rect><rect fill="var(--art-awning)" height="11" rx="3" width="108" x="276" y="190"></rect><rect fill="var(--art-glow)" height="16" opacity=".85" rx="2" width="72" x="294" y="206"></rect><rect fill="var(--art-stall)" height="26" width="3" x="278" y="168"></rect><rect fill="var(--art-stall)" height="26" width="3" x="379" y="168"></rect><path d="M311,188 c-5,-10 6,-14 1,-24 c-4,-9 5,-13 1,-21" fill="none" opacity=".42" stroke="var(--art-steam)" stroke-linecap="round" stroke-width="1.8"></path><path d="M342,188 c-5,-10 6,-14 1,-24 c-4,-9 5,-13 1,-21" fill="none" opacity=".42" stroke="var(--art-steam)" stroke-linecap="round" stroke-width="1.8"></path><rect fill="var(--art-nightground)" height="16" width="400" x="0" y="234"></rect></svg></div>
+<div class="shot shot-card" data-hides="#art-night" data-shot=""><img alt="The evening vegan food crawl in Yeonnam-dong" src="photos/tour-night.jpg"/></div>
+<div class="tour-top">
+<div>
+<h3 data-i18n="t046">Night Crawl: Five Tables</h3>
+<div class="tour-meta"><span data-i18n="t047">Evening</span><span data-i18n="t048">4 hours</span><span data-i18n="t049">2–8 guests</span><span data-i18n="t050">Food included</span></div>
+</div>
+<div class="price"><b>₩135,000</b><small data-i18n="t051">per person</small></div>
+</div>
+<p data-i18n="t052">Five stops between Yeonnam-dong and Hongdae, all of it vegan, none of it a compromise. You eat
           standing up, you eat sitting down, and you finish with something sweet.</p>
-        <ul class="chips">
-          <li>Vegan tteokbokki</li><li>Korean-Chinese</li><li>Vegan bakery</li>
-          <li>Makgeolli bar</li><li>Dessert stop</li><li>Yeontral Park</li>
-        </ul>
-        <div class="tour-foot"><a class="btn btn-quiet" href="#book" data-pick="Night Crawl: Five Tables — evening">Book this tour</a></div>
-      </article>
-
-      <article class="tour">
-        <div class="shot shot-card" data-shot><img src="photos/tour-custom.jpg" alt="A custom private tour of Seoul"></div>
-        <div class="tour-top">
-          <div>
-            <h3>Build Your Own</h3>
-            <div class="tour-meta"><span>3 hours to several days</span><span>Private</span><span>Any size</span></div>
-          </div>
-          <div class="price"><b>From ₩45,000</b><small>per hour, per group</small></div>
-        </div>
-        <p>Tell me what you’re actually after and I’ll draw the route. Popular requests: Seongsu’s warehouse
+<ul class="chips">
+<li data-i18n="t053">Vegan tteokbokki</li><li data-i18n="t054">Korean-Chinese</li><li data-i18n="t055">Vegan bakery</li>
+<li data-i18n="t056">Makgeolli bar</li><li data-i18n="t057">Dessert stop</li><li data-i18n="t058">Yeontral Park</li>
+</ul>
+<div class="tour-foot"><a class="btn btn-quiet" data-i18n="b08" data-pick="Night Crawl: Five Tables — evening" href="#book">Book this tour</a></div>
+</article>
+<article class="tour">
+<div class="art" id="art-custom"><svg class="art-svg" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><title>An illustration of a custom route linking a palace, a meal, a tea house and a hill</title><rect fill="var(--art-sky)" height="250" width="400"></rect><path d="M0,200 C56,186 84,194 124,188 C178,180 214,196 262,188 C308,181 358,196 400,188 L400,250 L0,250 Z" fill="var(--art-far)" opacity=".75"></path><circle cx="104" cy="58" fill="var(--art-sun)" opacity=".5" r="27"></circle><path d="M44,178 C82,120 118,178 158,126 C196,78 234,150 274,104 C306,66 336,106 360,72" fill="none" stroke="var(--art-near)" stroke-dasharray="8 9" stroke-linecap="round" stroke-width="3"></path><circle cx="44" cy="178" fill="var(--art-near)" r="20"></circle><path d="M32,175 C38,181 50,181 56,175 L51,169 L37,169 Z" fill="var(--art-sky)"></path><rect fill="var(--art-sky)" height="9" width="16" x="36" y="179"></rect><circle cx="158" cy="126" fill="var(--art-near)" r="20"></circle><path d="M146,125 a12,12 0 0 0 24,0 Z" fill="var(--art-sky)"></path><rect fill="var(--art-sky)" height="3" rx="1.5" width="22" x="147" y="120"></rect><circle cx="274" cy="104" fill="var(--art-near)" r="20"></circle><path d="M263,101 h18 v7 a9,9 0 0 1 -18,0 Z" fill="var(--art-sky)"></path><path d="M282,102 a5,5 0 0 1 0,9" fill="none" stroke="var(--art-sky)" stroke-width="2.4"></path><path d="M270,97 v-6 M277,97 v-8" stroke="var(--art-sky)" stroke-linecap="round" stroke-width="2"></path><circle cx="360" cy="72" fill="var(--art-near)" r="20"></circle><path d="M347,80 l9,-15 l6,9 l4,-6 l8,12 Z" fill="var(--art-sky)"></path><rect fill="var(--art-near)" height="14" opacity=".5" width="400" x="0" y="236"></rect></svg></div>
+<div class="shot shot-card" data-hides="#art-custom" data-shot=""><img alt="A custom private tour of Seoul" src="photos/tour-custom.jpg"/></div>
+<div class="tour-top">
+<div>
+<h3 data-i18n="t059">Build Your Own</h3>
+<div class="tour-meta"><span data-i18n="t060">3 hours to several days</span><span data-i18n="t061">Private</span><span data-i18n="t062">Any size</span></div>
+</div>
+<div class="price"><b data-i18n="x02">From ₩45,000</b><small data-i18n="t063">per hour, per group</small></div>
+</div>
+<p data-i18n="t064">Tell me what you’re actually after and I’ll draw the route. Popular requests: Seongsu’s warehouse
           cafés, a temple stay, a market run, a cooking class, or a DMZ day with lunch that isn’t a ham sandwich.</p>
-        <ul class="chips">
-          <li>Multi-day itineraries</li><li>Seongsu &amp; Seoul Forest</li><li>Cooking class</li>
-          <li>Temple stay</li><li>DMZ day trip</li><li>Kids &amp; strollers</li>
-        </ul>
-        <div class="tour-foot"><a class="btn btn-quiet" href="#book" data-pick="Build Your Own — custom">Ask for a plan</a></div>
-      </article>
-
-    </div>
-  </div>
+<ul class="chips">
+<li data-i18n="t065">Multi-day itineraries</li><li data-i18n="t066">Seongsu &amp; Seoul Forest</li><li data-i18n="t067">Cooking class</li>
+<li data-i18n="t068">Temple stay</li><li data-i18n="t069">DMZ day trip</li><li data-i18n="t070">Kids &amp; strollers</li>
+</ul>
+<div class="tour-foot"><a class="btn btn-quiet" data-i18n="b09" data-pick="Build Your Own — custom" href="#book">Ask for a plan</a></div>
+</article>
+</div>
+</div>
 </section>
-
+<!-- ============ ROUTE MAP ============ -->
+<section class="section tint" id="map">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t071">Where they go</p>
+<h2 data-i18n="t072">The four routes, on one map</h2>
+<p data-i18n="t073">Central Seoul, drawn to scale. Pick a tour to see the ground it covers — and how little
+        of it is spent on a subway.</p>
+</div>
+<div aria-label="Choose a tour to show on the map" class="map-bar" role="group">
+<button aria-pressed="false" class="map-btn" data-go="palace" data-i18n="t074" type="button">Palace &amp; Temple Table <small>Half day</small></button>
+<button aria-pressed="true" class="map-btn" data-go="fullday" data-i18n="t075" type="button">Seoul, Fully Plant-Based <small>Full day</small></button>
+<button aria-pressed="false" class="map-btn" data-go="night" data-i18n="t076" type="button">Night Crawl: Five Tables <small>Evening</small></button>
+<button aria-pressed="false" class="map-btn" data-go="custom" data-i18n="t077" type="button">Build Your Own <small>Private</small></button>
+</div>
+<div class="map-frame"><svg aria-labelledby="mapTitle" class="map-svg" role="img" viewbox="0 0 900 571" xmlns="http://www.w3.org/2000/svg"><title id="mapTitle">A map of central Seoul showing where each tour goes</title><rect fill="var(--map-ground)" height="571" width="900"></rect><path d="M0,0 L900,0 L900,46 C774,30 648,58 540,42 C414,26 288,54 180,38 C90,24 36,50 0,36 Z" fill="var(--map-hill)" opacity=".8"></path><path d="M0.0,315.6 C34.1,343.7 80.1,398.1 155.2,443.3 C230.3,488.6 269.4,500.3 341.4,521.3 C413.4,542.4 416.7,545.3 482.4,539.1 C548.2,532.8 575.9,514.0 640.4,493.0 C705.0,471.9 718.8,463.6 775.9,443.3 C833.0,423.0 872.7,410.1 900.0,400.8" fill="none" stroke="var(--map-water)" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"></path><text class="map-water-label" x="409" y="540">HAN RIVER</text><ellipse cx="444" cy="297" fill="var(--map-hill)" rx="52" ry="34"></ellipse><g class="map-places"><g class="pl" data-place="gyeongbokgung"><circle cx="380.9" cy="91.5" r="4"></circle><text text-anchor="end" x="364.9" y="96.5">Gyeongbokgung</text></g><g class="pl" data-place="bukchon"><circle cx="426.0" cy="70.2" r="4"></circle><text text-anchor="start" x="442.0" y="74.2">Bukchon</text></g><g class="pl" data-place="jogyesa"><circle cx="409.1" cy="134.8" r="4"></circle><text text-anchor="end" x="393.1" y="116.8">Jogyesa</text></g><g class="pl" data-place="insadong"><circle cx="436.2" cy="128.4" r="4"></circle><text text-anchor="end" x="416.2" y="145.4">Insadong</text></g><g class="pl" data-place="ikseondong"><circle cx="458.7" cy="138.3" r="4"></circle><text text-anchor="start" x="474.7" y="154.3">Ikseondong</text></g><g class="pl" data-place="cheonggyecheon"><circle cx="397.8" cy="166.7" r="4"></circle><text text-anchor="end" x="381.8" y="171.7">Cheonggyecheon</text></g><g class="pl" data-place="myeongdong"><circle cx="426.0" cy="205.0" r="4"></circle><text text-anchor="start" x="442.0" y="210.0">Myeongdong</text></g><g class="pl" data-place="namsan"><circle cx="444.1" cy="292.9" r="4"></circle><text text-anchor="start" x="462.1" y="297.9">Namsan</text></g><g class="pl" data-place="haebangchon"><circle cx="428.8" cy="368.8" r="4"></circle><text text-anchor="end" x="412.8" y="373.8">Haebangchon</text></g><g class="pl" data-place="itaewon"><circle cx="480.2" cy="411.4" r="4"></circle><text text-anchor="start" x="496.2" y="416.4">Itaewon</text></g><g class="pl" data-place="hongdae"><circle cx="79.6" cy="256.8" r="4"></circle><text text-anchor="middle" x="79.6" y="282.8">Hongdae</text></g><g class="pl" data-place="yeonnam"><circle cx="90.3" cy="205.0" r="4"></circle><text text-anchor="middle" x="90.3" y="185.0">Yeonnam-dong</text></g><g class="pl" data-place="seoulforest"><circle cx="721.7" cy="341.2" r="4"></circle><text text-anchor="middle" x="721.7" y="367.2">Seoul Forest</text></g><g class="pl" data-place="seongsu"><circle cx="825.0" cy="340.5" r="4"></circle><text text-anchor="middle" x="825.0" y="320.5">Seongsu</text></g></g><g class="route" data-route="palace"><path class="route-line" d="M380.9,91.5 C393.5,85.5 418.1,58.1 426.0,70.2 C433.9,82.3 406.2,118.5 409.1,134.8 C411.9,151.1 428.6,130.2 436.2,128.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><g class="stop"><circle cx="380.9" cy="91.5" r="11"></circle><text text-anchor="middle" x="380.9" y="95.5">1</text></g><g class="stop"><circle cx="426.0" cy="70.2" r="11"></circle><text text-anchor="middle" x="426.0" y="74.2">2</text></g><g class="stop"><circle cx="409.1" cy="134.8" r="11"></circle><text text-anchor="middle" x="409.1" y="138.8">3</text></g><g class="stop"><circle cx="436.2" cy="128.4" r="11"></circle><text text-anchor="middle" x="436.2" y="132.4">4</text></g></g><g class="route" data-route="fullday"><path class="route-line" d="M380.9,91.5 C393.5,85.5 410.5,59.9 426.0,70.2 C441.5,80.6 427.0,109.3 436.2,128.4 C445.3,147.5 469.5,127.6 458.7,138.3 C448.0,149.0 401.9,123.4 397.8,166.7 C393.7,210.0 421.0,224.4 444.1,292.9 C467.1,361.5 470.1,378.2 480.2,411.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><g class="stop"><circle cx="380.9" cy="91.5" r="11"></circle><text text-anchor="middle" x="380.9" y="95.5">1</text></g><g class="stop"><circle cx="426.0" cy="70.2" r="11"></circle><text text-anchor="middle" x="426.0" y="74.2">2</text></g><g class="stop"><circle cx="436.2" cy="128.4" r="11"></circle><text text-anchor="middle" x="436.2" y="132.4">3</text></g><g class="stop"><circle cx="458.7" cy="138.3" r="11"></circle><text text-anchor="middle" x="458.7" y="142.3">4</text></g><g class="stop"><circle cx="397.8" cy="166.7" r="11"></circle><text text-anchor="middle" x="397.8" y="170.7">5</text></g><g class="stop"><circle cx="444.1" cy="292.9" r="11"></circle><text text-anchor="middle" x="444.1" y="296.9">6</text></g><g class="stop"><circle cx="480.2" cy="411.4" r="11"></circle><text text-anchor="middle" x="480.2" y="415.4">7</text></g></g><g class="route" data-route="night"><path class="route-line" d="M90.3,205.0 C87.3,219.5 82.6,242.3 79.6,256.8" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><g class="stop"><circle cx="90.3" cy="205.0" r="11"></circle><text text-anchor="middle" x="90.3" y="209.0">1</text></g><g class="stop"><circle cx="79.6" cy="256.8" r="11"></circle><text text-anchor="middle" x="79.6" y="260.8">2</text></g></g><g class="route" data-route="custom"><path class="route-line" d="M90.3,205.0 C171.6,173.2 175.2,53.6 380.9,91.5 C586.6,129.4 797.1,250.9 825.0,340.5 C852.8,430.0 576.7,391.5 480.2,411.4" fill="none" stroke-dasharray="10 11" stroke-linecap="round" stroke-linejoin="round"></path><g class="stop"><circle cx="90.3" cy="205.0" r="11"></circle><text text-anchor="middle" x="90.3" y="209.0">1</text></g><g class="stop"><circle cx="380.9" cy="91.5" r="11"></circle><text text-anchor="middle" x="380.9" y="95.5">2</text></g><g class="stop"><circle cx="825.0" cy="340.5" r="11"></circle><text text-anchor="middle" x="825.0" y="344.5">3</text></g><g class="stop"><circle cx="480.2" cy="411.4" r="11"></circle><text text-anchor="middle" x="480.2" y="415.4">4</text></g></g></svg></div>
+<p class="map-note" id="mapNote"></p>
+</div>
+</section>
 <!-- ============ A DAY ============ -->
-<section class="section tint" id="day">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Hour by hour</p>
-      <h2>A day on the full-day route</h2>
-      <p>This is the real shape of <em>Seoul, Fully Plant-Based</em>. Times shift with the season, the weather
-        and how long you want to sit &mdash; but the rhythm holds: walk, eat properly, walk, eat properly again.</p>
-    </div>
-
-    <ol class="rail">
-      <li>
-        <time datetime="09:30">09:30</time>
-        <h4>I meet you in your lobby</h4>
-        <p>Anywhere in Jongno, Myeongdong, Hongdae or Itaewon. Further out and we’ll pick a subway station instead.</p>
-      </li>
-      <li>
-        <time datetime="10:00">10:00</time>
-        <h4>Gyeongbokgung Palace</h4>
-        <p>In through Gwanghwamun for the guard changing, then the throne hall and the pavilion on the pond that everyone photographs and few people sit at.</p>
-      </li>
-      <li>
-        <time datetime="11:15">11:15</time>
-        <h4>Bukchon, the lanes without the crowds</h4>
-        <p>Six hundred years of hanok rooflines. We take the residential side, quietly, because people still live here.</p>
-      </li>
-      <li class="meal">
-        <time datetime="12:30">12:30</time>
-        <h4>Lunch &mdash; temple food in Insadong</h4>
-        <p>A seated course of seasonal mountain vegetables, house-fermented pastes and rice. Usually Sanchon or Osegyehyang, depending on the day and your appetite.</p>
-      </li>
-      <li>
-        <time datetime="14:00">14:00</time>
-        <h4>Jogyesa Temple, then a tea house</h4>
-        <p>The lantern canopy and the 500-year-old white pine, then wild-flower or jujube tea in a wooden room off the Insadong main street.</p>
-      </li>
-      <li>
-        <time datetime="15:15">15:15</time>
-        <h4>Ikseondong &amp; a vegan bakery stop</h4>
-        <p>A 1930s hanok district turned into the narrowest coffee alleys in the city. Croissants here are properly good and properly plant-based.</p>
-      </li>
-      <li>
-        <time datetime="16:45">16:45</time>
-        <h4>Cheonggyecheon to Namsan</h4>
-        <p>The stream walk out of downtown, then up the mountain by cable car for the city at the hour it looks best.</p>
-      </li>
-      <li class="meal">
-        <time datetime="18:00">18:00</time>
-        <h4>Dinner &mdash; Itaewon</h4>
-        <p>Vegan Korean-Chinese: black-bean noodles, sweet-and-sour “pork”, dumplings, the entire table covered. Or Korean BBQ-style ssambap if you’d rather grill.</p>
-      </li>
-      <li>
-        <time datetime="19:30">19:30</time>
-        <h4>Back to your hotel</h4>
-        <p>Or I walk you to a bar worth staying out for, and hand you a list for the rest of your trip.</p>
-      </li>
-    </ol>
-  </div>
+<section class="section" id="day">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t078">Hour by hour</p>
+<h2 data-i18n="t079">A day on the full-day route</h2>
+<p data-i18n="t080">This is the real shape of <em>Seoul, Fully Plant-Based</em>. Times shift with the season, the weather
+        and how long you want to sit — but the rhythm holds: walk, eat properly, walk, eat properly again.</p>
+</div>
+<ol class="rail">
+<li data-i18n="t081">
+<time datetime="09:30">09:30</time>
+<h4>I meet you in your lobby</h4>
+<p>Anywhere in Jongno, Myeongdong, Hongdae or Itaewon. Further out and we’ll pick a subway station instead.</p>
+</li>
+<li data-i18n="t082">
+<time datetime="10:00">10:00</time>
+<h4>Gyeongbokgung Palace</h4>
+<p>In through Gwanghwamun for the guard changing, then the throne hall and the pavilion on the pond that everyone photographs and few people sit at.</p>
+</li>
+<li data-i18n="t083">
+<time datetime="11:15">11:15</time>
+<h4>Bukchon, the lanes without the crowds</h4>
+<p>Six hundred years of hanok rooflines. We take the residential side, quietly, because people still live here.</p>
+</li>
+<li class="meal" data-i18n="t084">
+<time datetime="12:30">12:30</time>
+<h4>Lunch — temple food in Insadong</h4>
+<p>A seated course of seasonal mountain vegetables, house-fermented pastes and rice. Usually Sanchon or Osegyehyang, depending on the day and your appetite.</p>
+</li>
+<li data-i18n="t085">
+<time datetime="14:00">14:00</time>
+<h4>Jogyesa Temple, then a tea house</h4>
+<p>The lantern canopy and the 500-year-old white pine, then wild-flower or jujube tea in a wooden room off the Insadong main street.</p>
+</li>
+<li data-i18n="t086">
+<time datetime="15:15">15:15</time>
+<h4>Ikseondong &amp; a vegan bakery stop</h4>
+<p>A 1930s hanok district turned into the narrowest coffee alleys in the city. Croissants here are properly good and properly plant-based.</p>
+</li>
+<li data-i18n="t087">
+<time datetime="16:45">16:45</time>
+<h4>Cheonggyecheon to Namsan</h4>
+<p>The stream walk out of downtown, then up the mountain by cable car for the city at the hour it looks best.</p>
+</li>
+<li class="meal" data-i18n="t088">
+<time datetime="18:00">18:00</time>
+<h4>Dinner — Itaewon</h4>
+<p>Vegan Korean-Chinese: black-bean noodles, sweet-and-sour “pork”, dumplings, the entire table covered. Or Korean BBQ-style ssambap if you’d rather grill.</p>
+</li>
+<li data-i18n="t089">
+<time datetime="19:30">19:30</time>
+<h4>Back to your hotel</h4>
+<p>Or I walk you to a bar worth staying out for, and hand you a list for the rest of your trip.</p>
+</li>
+</ol>
+</div>
 </section>
-
 <!-- ============ GALLERY (appears once photos are added) ============ -->
-<section class="section" id="gallery" data-gallery hidden>
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Photographs</p>
-      <h2>Seoul, as we walk it</h2>
-      <p>The palaces, the back lanes and the tables &mdash; roughly in the order a full day meets them.</p>
-    </div>
-    <div class="gal">
-        <figure class="shot shot-gal" data-shot><img src="photos/gallery-palace.jpg" alt="A palace courtyard in Seoul"></figure>
-        <figure class="shot shot-gal" data-shot><img src="photos/gallery-hanok.jpg" alt="A quiet hanok lane in Bukchon"></figure>
-        <figure class="shot shot-gal" data-shot><img src="photos/gallery-table.jpg" alt="A vegan Korean table laid with banchan"></figure>
-        <figure class="shot shot-gal" data-shot><img src="photos/gallery-temple.jpg" alt="A Buddhist temple-food course"></figure>
-        <figure class="shot shot-gal" data-shot><img src="photos/gallery-market.jpg" alt="A Seoul street food market"></figure>
-        <figure class="shot shot-gal" data-shot><img src="photos/gallery-city.jpg" alt="Seoul from Namsan at dusk"></figure>
-    </div>
-  </div>
+<section class="section tint" data-gallery="" hidden="" id="gallery">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t090">Photographs</p>
+<h2 data-i18n="t091">Seoul, as we walk it</h2>
+<p data-i18n="t092">The palaces, the back lanes and the tables — roughly in the order a full day meets them.</p>
+</div>
+<div class="gal">
+<figure class="shot shot-gal" data-shot=""><img alt="A palace courtyard in Seoul" src="photos/gallery-palace.jpg"/></figure>
+<figure class="shot shot-gal" data-shot=""><img alt="A quiet hanok lane in Bukchon" src="photos/gallery-hanok.jpg"/></figure>
+<figure class="shot shot-gal" data-shot=""><img alt="A vegan Korean table laid with banchan" src="photos/gallery-table.jpg"/></figure>
+<figure class="shot shot-gal" data-shot=""><img alt="A Buddhist temple-food course" src="photos/gallery-temple.jpg"/></figure>
+<figure class="shot shot-gal" data-shot=""><img alt="A Seoul street food market" src="photos/gallery-market.jpg"/></figure>
+<figure class="shot shot-gal" data-shot=""><img alt="Seoul from Namsan at dusk" src="photos/gallery-city.jpg"/></figure>
+</div>
+</div>
 </section>
-
 <!-- ============ PHRASES ============ -->
-<section class="section" id="phrases">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Yours to keep</p>
-      <h2>Two sentences to carry in your pocket</h2>
-      <p>For the meals you’ll eat without me. Show the Korean on your phone &mdash; it’s specific enough that a
+<section class="section tint" id="phrases">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t093">Yours to keep</p>
+<h2 data-i18n="t094">Two sentences to carry in your pocket</h2>
+<p data-i18n="t095">For the meals you’ll eat without me. Show the Korean on your phone — it’s specific enough that a
         kitchen can actually answer it, which “I’m vegetarian” is not.</p>
-    </div>
-
-    <div class="phrase-grid">
-      <article class="phrase">
-        <p class="hangul" id="p1" lang="ko">저는 비건이에요. 고기, 생선, 계란, 우유, 젓갈, 육수 다 못 먹어요.</p>
-        <p class="roman">Jeoneun bigeon-ieyo. Gogi, saengseon, gyeran, uyu, jeotgal, yuksu da mot meogeoyo.</p>
-        <p class="eng">I’m vegan. I can’t eat meat, fish, egg, dairy, fermented seafood paste, or meat and fish broth.</p>
-        <button class="btn btn-quiet" type="button" data-copy="p1">Copy Korean</button>
-      </article>
-      <article class="phrase">
-        <p class="hangul" id="p2" lang="ko">이 음식에 육수나 젓갈이 들어가나요?</p>
-        <p class="roman">I eumsig-e yuksu-na jeotgal-i deureo-ganayo?</p>
-        <p class="eng">Does this dish contain meat or fish broth, or fermented seafood paste? &mdash; the single most
+</div>
+<div class="phrase-grid">
+<article class="phrase">
+<p class="hangul" data-i18n="t096" id="p1">저는 비건이에요. 고기, 생선, 계란, 우유, 젓갈, 육수 다 못 먹어요.</p>
+<p class="roman" data-i18n="t097">Jeoneun bigeon-ieyo. Gogi, saengseon, gyeran, uyu, jeotgal, yuksu da mot meogeoyo.</p>
+<p class="eng" data-i18n="t098">I’m vegan. I can’t eat meat, fish, egg, dairy, fermented seafood paste, or meat and fish broth.</p>
+<button class="btn btn-quiet" data-copy="p1" data-i18n="t099" type="button">Copy Korean</button>
+</article>
+<article class="phrase">
+<p class="hangul" data-i18n="t100" id="p2">이 음식에 육수나 젓갈이 들어가나요?</p>
+<p class="roman" data-i18n="t101">I eumsig-e yuksu-na jeotgal-i deureo-ganayo?</p>
+<p class="eng" data-i18n="t102">Does this dish contain meat or fish broth, or fermented seafood paste? — the single most
           useful question you can ask in a Korean restaurant.</p>
-        <button class="btn btn-quiet" type="button" data-copy="p2">Copy Korean</button>
-      </article>
-    </div>
-  </div>
+<button class="btn btn-quiet" data-copy="p2" data-i18n="t103" type="button">Copy Korean</button>
+</article>
+</div>
+</div>
 </section>
-
 <!-- ============ WHERE WE EAT ============ -->
-<section class="section tint" id="eat">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Where we eat</p>
-      <h2>The tables, by neighbourhood</h2>
-      <p>A working list, not a fixed menu. Which of these we sit at depends on the day of the week, the season
-        and what you tell me you’re craving &mdash; and I check every one is still open before we set out.</p>
-    </div>
-
-    <div class="hoods">
-      <section class="hood">
-        <h3>Insadong &amp; Jongno <span class="kr" lang="ko">인사동 · 종로</span></h3>
-        <p>Palaces, temples, and the oldest plant-based cooking in the country.</p>
-        <ul>
-          <li><b>Sanchon <span class="kr" lang="ko">산촌</span></b><span class="desc">Temple-food course in a wooden room off the main street. A long lunch, many small dishes.</span></li>
-          <li><b>Balwoo Gongyang <span class="kr" lang="ko">발우공양</span></b><span class="desc">Michelin-starred temple cuisine across from Jogyesa. Book weeks ahead; I’ll do it.</span></li>
-          <li><b>Osegyehyang <span class="kr" lang="ko">오세계향</span></b><span class="desc">Fully vegan Korean. Tofu stew, fried kimchi mandu, sweet-and-spicy soy “chicken”.</span></li>
-          <li><b>Maru Kimbap <span class="kr" lang="ko">마루 자연식 김밥</span></b><span class="desc">Vegan kimbap, fish-free eomuk and tteokbokki. Cheap, fast, excellent.</span></li>
-          <li><b>Vegan Insa <span class="kr" lang="ko">비건인사</span></b><span class="desc">Tteokguk, fried plant-based chicken, bibimbap with a vegan egg. In Ikseondong.</span></li>
-        </ul>
-      </section>
-
-      <section class="hood">
-        <h3>Itaewon &amp; Yongsan <span class="kr" lang="ko">이태원 · 용산</span></h3>
-        <p>Namsan on one side, the most international eating in Seoul on the other.</p>
-        <ul>
-          <li><b>Camouflage <span class="kr" lang="ko">카모플라쥬</span></b><span class="desc">Entirely vegan Chinese. Orange “chicken”, kung pao, fried rice worth the trip alone.</span></li>
-          <li><b>ALT.a</b><span class="desc">Vegan Korean-Chinese: jajangmyeon, jjamppong, dumplings. The comfort-food stop.</span></li>
-          <li><b>Plant Cafe <span class="kr" lang="ko">플랜트</span></b><span class="desc">The one that started it for a lot of people. Burgers, wraps, an actual dessert case.</span></li>
-          <li><b>Vegetus <span class="kr" lang="ko">베지투스</span></b><span class="desc">Lentil-patty burgers in Haebangchon, up the hill toward Namsan.</span></li>
-          <li><b>byTOFU <span class="kr" lang="ko">바이토푸</span></b><span class="desc">Sunrise tofu bowls and eggless sandwiches. Good light lunch before a long walk.</span></li>
-        </ul>
-      </section>
-
-      <section class="hood">
-        <h3>Yeonnam &amp; Hongdae <span class="kr" lang="ko">연남동 · 홍대</span></h3>
-        <p>Where the night crawl runs. Park benches, indie music, bakeries.</p>
-        <ul>
-          <li><b>Plant Cafe Yeonnam <span class="kr" lang="ko">플랜트 연남</span></b><span class="desc">The Yeontral Park branch, with a bakery counter at the front.</span></li>
-          <li><b>URT</b><span class="desc">Vegan restaurant and bakery. Pistachio-chocolate croissants, tomato-basil danish.</span></li>
-          <li><b>For Four Bread</b><span class="desc">Fully vegan artisan bakery. Madeleines, raw cheesecakes, some gluten-free.</span></li>
-          <li><b>Nuldam Space <span class="kr" lang="ko">늘담</span></b><span class="desc">Vegan croissants and croffles. Branches near Gyeongbokgung and in Haebangchon.</span></li>
-          <li><b>Veganique</b><span class="desc">Brownies, cakes and milk-free tea near Ewha. Worth a detour on the way back.</span></li>
-        </ul>
-      </section>
-    </div>
-  </div>
+<section class="section" id="eat">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t104">Where we eat</p>
+<h2 data-i18n="t105">The tables, by neighbourhood</h2>
+<p data-i18n="t106">A working list, not a fixed menu. Which of these we sit at depends on the day of the week, the season
+        and what you tell me you’re craving — and I check every one is still open before we set out.</p>
+</div>
+<div class="hoods">
+<section class="hood">
+<h3 data-i18n="t107">Insadong &amp; Jongno <span class="kr" lang="ko">인사동 · 종로</span></h3>
+<p data-i18n="t108">Palaces, temples, and the oldest plant-based cooking in the country.</p>
+<ul>
+<li data-i18n="t109"><b>Sanchon <span class="kr" lang="ko">산촌</span></b><span class="desc">Temple-food course in a wooden room off the main street. A long lunch, many small dishes.</span></li>
+<li data-i18n="t110"><b>Balwoo Gongyang <span class="kr" lang="ko">발우공양</span></b><span class="desc">Michelin-starred temple cuisine across from Jogyesa. Book weeks ahead; I’ll do it.</span></li>
+<li data-i18n="t111"><b>Osegyehyang <span class="kr" lang="ko">오세계향</span></b><span class="desc">Fully vegan Korean. Tofu stew, fried kimchi mandu, sweet-and-spicy soy “chicken”.</span></li>
+<li data-i18n="t112"><b>Maru Kimbap <span class="kr" lang="ko">마루 자연식 김밥</span></b><span class="desc">Vegan kimbap, fish-free eomuk and tteokbokki. Cheap, fast, excellent.</span></li>
+<li data-i18n="t113"><b>Vegan Insa <span class="kr" lang="ko">비건인사</span></b><span class="desc">Tteokguk, fried plant-based chicken, bibimbap with a vegan egg. In Ikseondong.</span></li>
+</ul>
 </section>
-
+<section class="hood">
+<h3 data-i18n="t114">Itaewon &amp; Yongsan <span class="kr" lang="ko">이태원 · 용산</span></h3>
+<p data-i18n="t115">Namsan on one side, the most international eating in Seoul on the other.</p>
+<ul>
+<li data-i18n="t116"><b>Camouflage <span class="kr" lang="ko">카모플라쥬</span></b><span class="desc">Entirely vegan Chinese. Orange “chicken”, kung pao, fried rice worth the trip alone.</span></li>
+<li data-i18n="t117"><b>ALT.a</b><span class="desc">Vegan Korean-Chinese: jajangmyeon, jjamppong, dumplings. The comfort-food stop.</span></li>
+<li data-i18n="t118"><b>Plant Cafe <span class="kr" lang="ko">플랜트</span></b><span class="desc">The one that started it for a lot of people. Burgers, wraps, an actual dessert case.</span></li>
+<li data-i18n="t119"><b>Vegetus <span class="kr" lang="ko">베지투스</span></b><span class="desc">Lentil-patty burgers in Haebangchon, up the hill toward Namsan.</span></li>
+<li data-i18n="t120"><b>byTOFU <span class="kr" lang="ko">바이토푸</span></b><span class="desc">Sunrise tofu bowls and eggless sandwiches. Good light lunch before a long walk.</span></li>
+</ul>
+</section>
+<section class="hood">
+<h3 data-i18n="t121">Yeonnam &amp; Hongdae <span class="kr" lang="ko">연남동 · 홍대</span></h3>
+<p data-i18n="t122">Where the night crawl runs. Park benches, indie music, bakeries.</p>
+<ul>
+<li data-i18n="t123"><b>Plant Cafe Yeonnam <span class="kr" lang="ko">플랜트 연남</span></b><span class="desc">The Yeontral Park branch, with a bakery counter at the front.</span></li>
+<li data-i18n="t124"><b>URT</b><span class="desc">Vegan restaurant and bakery. Pistachio-chocolate croissants, tomato-basil danish.</span></li>
+<li data-i18n="t125"><b>For Four Bread</b><span class="desc">Fully vegan artisan bakery. Madeleines, raw cheesecakes, some gluten-free.</span></li>
+<li data-i18n="t126"><b>Nuldam Space <span class="kr" lang="ko">늘담</span></b><span class="desc">Vegan croissants and croffles. Branches near Gyeongbokgung and in Haebangchon.</span></li>
+<li data-i18n="t127"><b>Veganique</b><span class="desc">Brownies, cakes and milk-free tea near Ewha. Worth a detour on the way back.</span></li>
+</ul>
+</section>
+</div>
+</div>
+</section>
 <!-- ============ GUIDE ============ -->
-<section class="section" id="guide">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Your guide</p>
-      <h2>One person, and it’s me every time</h2>
-    </div>
-
-    <div class="guide">
-      <div class="guide-portrait">
-        <div class="shot shot-portrait" data-shot data-hides="#guideMark"><img src="photos/guide.jpg" alt="Keun Manjok, your guide in Seoul"></div>
-        <div class="big-mark" id="guideMark" aria-hidden="true">만</div>
-        <dl>
-          <div><dt>Guide</dt><dd>Keun Manjok <span class="kr" lang="ko">큰만족</span></dd></div>
-          <div><dt>Based</dt><dd>Seoul &mdash; born here, still here</dd></div>
-          <div><dt>Languages</dt><dd>English, Korean</dd></div>
-          <div><dt>Group size</dt><dd>Two to six, never more</dd></div>
-          <div><dt>Eating this way since</dt><dd>Long enough to have made every mistake for you</dd></div>
-        </dl>
-      </div>
-
-      <div class="guide-body">
-        <p>
-          <em>Manjok</em> <span class="kr" lang="ko">(만족)</span> is the Korean word for satisfaction &mdash; the feeling of
+<section class="section tint" id="guide">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t128">Your guide</p>
+<h2 data-i18n="t129">One person, and it’s me every time</h2>
+</div>
+<div class="guide">
+<div class="guide-portrait">
+<div class="shot shot-portrait" data-hides="#guideMark" data-shot=""><img alt="Keun Manjok, your guide in Seoul" src="photos/guide.jpg"/></div>
+<div aria-hidden="true" class="big-mark" id="guideMark">만</div>
+<dl>
+<div><dt data-i18n="t130">Guide</dt><dd data-i18n="t131">Keun Manjok <span class="kr" lang="ko">큰만족</span></dd></div>
+<div><dt data-i18n="t132">Based</dt><dd data-i18n="t133">Seoul — born here, still here</dd></div>
+<div><dt data-i18n="t134">Languages</dt><dd data-i18n="t135">English, Korean</dd></div>
+<div><dt data-i18n="t136">Group size</dt><dd data-i18n="t137">Two to six, never more</dd></div>
+<div><dt data-i18n="t138">Eating this way since</dt><dd data-i18n="t139">Long enough to have made every mistake for you</dd></div>
+</dl>
+</div>
+<div class="guide-body">
+<p data-i18n="t140">
+<em>Manjok</em> <span class="kr" lang="ko">(만족)</span> is the Korean word for satisfaction — the feeling of
           having had enough, and enough of the right thing. Friends started calling me <em>Keun Manjok</em>,
           “big satisfaction”, and it stuck hard enough that I put it on a business.
         </p>
-        <p class="pull">You should not have to leave a Korean table hungry, and you should not have to spend
+<p class="pull" data-i18n="t141">You should not have to leave a Korean table hungry, and you should not have to spend
           your holiday interrogating waiters.</p>
-        <p>
+<p data-i18n="t142">
           I’ve spent years working out which kitchens will genuinely cook without stock, which kimchi is made
           without jeotgal, and which chef will happily make a fifth version of a dish for someone with a nut
-          allergy. That knowledge doesn’t fit in a blog post &mdash; it changes every few months as places open
+          allergy. That knowledge doesn’t fit in a blog post — it changes every few months as places open
           and close. So I walk it with you instead.
         </p>
-        <p>
+<p data-i18n="t143">
           You get the same guide from the first email to the last stop. I’m not a booking desk that assigns you
           a stranger on the morning. If you write to me with a question at 11pm your time, I’m the one who
           answers it.
         </p>
-      </div>
-    </div>
-  </div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- ============ INCLUDED ============ -->
-<section class="section tint" id="included">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">No surprises</p>
-      <h2>What the price covers</h2>
-    </div>
-    <div class="incl">
-      <div class="incl-col">
-        <h3>Included in every tour</h3>
-        <ul>
-          <li><i>&#43;</i><span>A private English-speaking guide for your group alone</span></li>
-          <li><i>&#43;</i><span>All meals listed on the route, ordered and checked by me</span></li>
-          <li><i>&#43;</i><span>Palace, temple and museum admissions on the itinerary</span></li>
-          <li><i>&#43;</i><span>Subway, bus and cable-car fares while we’re together</span></li>
-          <li><i>&#43;</i><span>Restaurant reservations, including the ones that book out months ahead</span></li>
-          <li><i>&#43;</i><span>A written list of vegan places near your hotel, for the rest of your trip</span></li>
-        </ul>
-      </div>
-      <div class="incl-col out">
-        <h3>Not included</h3>
-        <ul>
-          <li><i>&minus;</i><span>Hotel and airport transfers</span></li>
-          <li><i>&minus;</i><span>Alcohol beyond the tasting pours on the night crawl</span></li>
-          <li><i>&minus;</i><span>Shopping, souvenirs and anything you can’t resist in Ikseondong</span></li>
-          <li><i>&minus;</i><span>Travel insurance</span></li>
-          <li><i>&minus;</i><span>Tips &mdash; not expected in Korea, and never on my tours</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<section class="section" id="included">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t144">No surprises</p>
+<h2 data-i18n="t145">What the price covers</h2>
+</div>
+<div class="incl">
+<div class="incl-col">
+<h3 data-i18n="t146">Included in every tour</h3>
+<ul>
+<li data-i18n="t147"><i>+</i><span>A private English-speaking guide for your group alone</span></li>
+<li data-i18n="t148"><i>+</i><span>All meals listed on the route, ordered and checked by me</span></li>
+<li data-i18n="t149"><i>+</i><span>Palace, temple and museum admissions on the itinerary</span></li>
+<li data-i18n="t150"><i>+</i><span>Subway, bus and cable-car fares while we’re together</span></li>
+<li data-i18n="t151"><i>+</i><span>Restaurant reservations, including the ones that book out months ahead</span></li>
+<li data-i18n="t152"><i>+</i><span>A written list of vegan places near your hotel, for the rest of your trip</span></li>
+</ul>
+</div>
+<div class="incl-col out">
+<h3 data-i18n="t153">Not included</h3>
+<ul>
+<li data-i18n="t154"><i>−</i><span>Hotel and airport transfers</span></li>
+<li data-i18n="t155"><i>−</i><span>Alcohol beyond the tasting pours on the night crawl</span></li>
+<li data-i18n="t156"><i>−</i><span>Shopping, souvenirs and anything you can’t resist in Ikseondong</span></li>
+<li data-i18n="t157"><i>−</i><span>Travel insurance</span></li>
+<li data-i18n="t158"><i>−</i><span>Tips — not expected in Korea, and never on my tours</span></li>
+</ul>
+</div>
+</div>
+</div>
 </section>
-
 <!-- ============ FAQ ============ -->
-<section class="section" id="faq">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Before you book</p>
-      <h2>Questions I actually get</h2>
-    </div>
-
-    <div class="faq">
-      <details open>
-        <summary>Is everything really vegan, or “vegan-friendly”?</summary>
-      <div class="answer"><p>Everything I serve you is vegan. Some of the restaurants we sit in are fully vegan
+<section class="section tint" id="faq">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t159">Before you book</p>
+<h2 data-i18n="t160">Questions I actually get</h2>
+</div>
+<div class="faq">
+<details open="">
+<summary data-i18n="t161">Is everything really vegan, or “vegan-friendly”?</summary>
+<div class="answer"><p data-i18n="t162">Everything I serve you is vegan. Some of the restaurants we sit in are fully vegan
         kitchens; a few are ordinary Korean restaurants where I’ve worked out exactly what can be made without
         stock, egg or jeotgal, and where the chef knows me. In the second case I order for the table and confirm
         it with the kitchen in Korean before anything is cooked.</p></div>
-      </details>
-
-      <details>
-        <summary>I have allergies as well &mdash; nuts, gluten, soy.</summary>
-        <div class="answer"><p>Tell me in the booking form and I’ll build the route around them. Soy is the hard
+</details>
+<details>
+<summary data-i18n="t163">I have allergies as well — nuts, gluten, soy.</summary>
+<div class="answer"><p data-i18n="t164">Tell me in the booking form and I’ll build the route around them. Soy is the hard
           one in Korean food and it takes some planning, but it’s very doable. Gluten-free is straightforward:
           rice is the staple, and several of the vegan bakeries do gluten-free lines. I’d rather know two weeks
           ahead than on the morning, but I’ve fixed worse on the day.</p></div>
-      </details>
-
-      <details>
-        <summary>Half my group isn’t vegan. Does that work?</summary>
-        <div class="answer"><p>Yes, and it’s more than half my bookings. The restaurants we visit are good enough
-          that nobody feels they’re being made to eat someone else’s diet &mdash; that’s the whole point of
+</details>
+<details>
+<summary data-i18n="t165">Half my group isn’t vegan. Does that work?</summary>
+<div class="answer"><p data-i18n="t166">Yes, and it’s more than half my bookings. The restaurants we visit are good enough
+          that nobody feels they’re being made to eat someone else’s diet — that’s the whole point of
           picking them carefully. If your non-vegan travellers want a Korean BBQ night too, I’ll tell you where
           to go and how to order.</p></div>
-      </details>
-
-      <details>
-        <summary>What if it rains?</summary>
-        <div class="answer"><p>We go anyway, with a rerouted day: covered markets, hanok cafés, museums,
+</details>
+<details>
+<summary data-i18n="t167">What if it rains?</summary>
+<div class="answer"><p data-i18n="t168">We go anyway, with a rerouted day: covered markets, hanok cafés, museums,
           underground shopping streets, and a longer lunch. Seoul in the rain is better than most cities in the
           sun. If a typhoon warning is issued, we reschedule or I refund you in full.</p></div>
-      </details>
-
-      <details>
-        <summary>How do I pay, and when?</summary>
-        <div class="answer"><p>Send the request below and I’ll reply with a confirmed itinerary and a payment
+</details>
+<details>
+<summary data-i18n="t169">How do I pay, and when?</summary>
+<div class="answer"><p data-i18n="t170">Send the request below and I’ll reply with a confirmed itinerary and a payment
           link. A 30% deposit holds the date; the rest is due on the day, in cash or by transfer. Cancel more
           than 72 hours ahead and the deposit is returned in full.</p></div>
-      </details>
-
-      <details>
-        <summary>Are children welcome?</summary>
-        <div class="answer"><p>Very. Under-6s go free, 7&ndash;12 at half price, and the pace changes to suit
+</details>
+<details>
+<summary data-i18n="t171">Are children welcome?</summary>
+<div class="answer"><p data-i18n="t172">Very. Under-6s go free, 7–12 at half price, and the pace changes to suit
           them: fewer stops, more park, and I’ll steer the food towards things children actually eat. Strollers
           are fine on every route except the steepest Bukchon lanes, which we can skip.</p></div>
-      </details>
-
-      <details>
-        <summary>Can you take a bigger group?</summary>
-        <div class="answer"><p>The walking tours cap at six because past that I can’t hear everyone’s questions
-          and restaurants can’t seat us together. For 8&ndash;15 people I’ll bring in a second guide I trust and
+</details>
+<details>
+<summary data-i18n="t173">Can you take a bigger group?</summary>
+<div class="answer"><p data-i18n="t174">The walking tours cap at six because past that I can’t hear everyone’s questions
+          and restaurants can’t seat us together. For 8–15 people I’ll bring in a second guide I trust and
           we split, then meet for meals. Ask and I’ll quote it.</p></div>
-      </details>
-
-      <details>
-        <summary>Do you run tours outside Seoul?</summary>
-        <div class="answer"><p>Day trips to the DMZ, Suwon’s fortress and Gangwon temple stays, yes &mdash; all
+</details>
+<details>
+<summary data-i18n="t175">Do you run tours outside Seoul?</summary>
+<div class="answer"><p data-i18n="t176">Day trips to the DMZ, Suwon’s fortress and Gangwon temple stays, yes — all
           under <em>Build Your Own</em>. Multi-city trips to Busan or Jeonju I’ll plan for you and hand over to
           people I know there, rather than pretending I know those cities as well as this one.</p></div>
-      </details>
-    </div>
-  </div>
+</details>
+</div>
+</div>
 </section>
-
 <!-- ============ BOOK ============ -->
-<section class="section tint" id="book">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Reserve a date</p>
-      <h2>Tell me when you’re here</h2>
-      <p>Nothing is charged now. Fill this in and you’ll get a written itinerary, a price for your exact group,
-        and my answers to whatever you’re worried about &mdash; usually within a few hours.</p>
-    </div>
-
-    <div class="book-grid">
-      <form class="form" id="bookForm" novalidate>
-        <div class="field">
-          <label for="f-name">Your name</label>
-          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Alex Nguyen">
-          <span class="err" data-err="f-name"></span>
-        </div>
-        <div class="field">
-          <label for="f-email">Email</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
-          <span class="err" data-err="f-email"></span>
-        </div>
-
-        <div class="field full">
-          <label for="f-tour">Which tour</label>
-          <select id="f-tour" name="tour">
-            <option>Seoul, Fully Plant-Based — full day</option>
-            <option>Palace &amp; Temple Table — half day</option>
-            <option>Night Crawl: Five Tables — evening</option>
-            <option>Build Your Own — custom</option>
-            <option>Not sure yet — recommend something</option>
-          </select>
-          <span class="err" data-err="f-tour"></span>
-        </div>
-
-        <div class="field">
-          <label for="f-date">Preferred date</label>
-          <input id="f-date" name="date" type="date">
-          <span class="err" data-err="f-date"></span>
-        </div>
-        <div class="field">
-          <label for="f-alt">Backup date <span class="opt">optional</span></label>
-          <input id="f-alt" name="alt" type="date">
-          <span class="err" data-err="f-alt"></span>
-        </div>
-
-        <div class="field">
-          <label for="f-guests">Guests</label>
-          <input id="f-guests" name="guests" type="number" min="1" max="20" step="1" value="2">
-          <span class="err" data-err="f-guests"></span>
-        </div>
-        <div class="field">
-          <label for="f-stay">Where you’re staying <span class="opt">optional</span></label>
-          <input id="f-stay" name="stay" type="text" placeholder="Myeongdong, Hongdae…">
-          <span class="err" data-err="f-stay"></span>
-        </div>
-
-        <div class="field full">
-          <label for="f-diet">How strict should the day be?</label>
-          <select id="f-diet" name="diet">
-            <option>Everyone is vegan</option>
-            <option>Vegan, plus non-vegan travellers in the group</option>
-            <option>Vegan and gluten-free</option>
-            <option>Vegan with other allergies — noted below</option>
-            <option>Vegetarian, dairy is fine</option>
-          </select>
-          <span class="err" data-err="f-diet"></span>
-        </div>
-
-        <div class="field full">
-          <label for="f-notes">Allergies, mobility, kids, anything you want me to know <span class="opt">optional</span></label>
-          <textarea id="f-notes" name="notes" placeholder="Severe peanut allergy. Two adults, one 5-year-old. We’d love a market and something with noodles."></textarea>
-          <span class="err" data-err="f-notes"></span>
-        </div>
-
-        <input class="hp" type="text" name="_honey" id="f-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-        <div class="form-actions">
-          <button class="btn btn-primary" type="submit" id="submitBtn">Send my request</button>
-          <p class="form-note" id="formNote">Nothing is charged and no card is asked for. You will get a written itinerary and a price first.</p>
-        </div>
-
-        <div class="sent" id="sent" hidden>
-          <div class="sent-top">
-            <h3>
-              <svg class="tick" viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="11" fill="currentColor" opacity=".15"/>
-                <path d="M7 12.4l3.3 3.3L17.2 8.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
+<section class="section" id="book">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow" data-i18n="t177">Reserve a date</p>
+<h2 data-i18n="t178">Tell me when you’re here</h2>
+<p data-i18n="t179">Nothing is charged now. Fill this in and you’ll get a written itinerary, a price for your exact group,
+        and my answers to whatever you’re worried about — usually within a few hours.</p>
+</div>
+<div class="book-grid">
+<form class="form" id="bookForm" novalidate="">
+<div class="field">
+<label data-i18n="t180" for="f-name">Your name</label>
+<input autocomplete="name" id="f-name" name="name" placeholder="Alex Nguyen" type="text"/>
+<span class="err" data-err="f-name"></span>
+</div>
+<div class="field">
+<label data-i18n="t181" for="f-email">Email</label>
+<input autocomplete="email" id="f-email" name="email" placeholder="you@example.com" type="email"/>
+<span class="err" data-err="f-email"></span>
+</div>
+<div class="field full">
+<label data-i18n="t182" for="f-tour">Which tour</label>
+<select id="f-tour" name="tour">
+<option data-i18n="t183" value="Seoul, Fully Plant-Based — full day">Seoul, Fully Plant-Based — full day</option>
+<option data-i18n="t184" value="Palace &amp; Temple Table — half day">Palace &amp; Temple Table — half day</option>
+<option data-i18n="t185" value="Night Crawl: Five Tables — evening">Night Crawl: Five Tables — evening</option>
+<option data-i18n="t186" value="Build Your Own — custom">Build Your Own — custom</option>
+<option data-i18n="t187" value="Not sure yet — recommend something">Not sure yet — recommend something</option>
+</select>
+<span class="err" data-err="f-tour"></span>
+</div>
+<div class="field">
+<label data-i18n="t188" for="f-date">Preferred date</label>
+<input id="f-date" name="date" type="date"/>
+<span class="err" data-err="f-date"></span>
+</div>
+<div class="field">
+<label data-i18n="t189" for="f-alt">Backup date <span class="opt">optional</span></label>
+<input id="f-alt" name="alt" type="date"/>
+<span class="err" data-err="f-alt"></span>
+</div>
+<div class="field">
+<label data-i18n="t190" for="f-guests">Guests</label>
+<input id="f-guests" max="20" min="1" name="guests" step="1" type="number" value="2"/>
+<span class="err" data-err="f-guests"></span>
+</div>
+<div class="field">
+<label data-i18n="t191" for="f-stay">Where you’re staying <span class="opt">optional</span></label>
+<input id="f-stay" name="stay" placeholder="Myeongdong, Hongdae…" type="text"/>
+<span class="err" data-err="f-stay"></span>
+</div>
+<div class="field full">
+<label data-i18n="t192" for="f-diet">How strict should the day be?</label>
+<select id="f-diet" name="diet">
+<option data-i18n="t193" value="Everyone is vegan">Everyone is vegan</option>
+<option data-i18n="t194" value="Vegan, plus non-vegan travellers in the group">Vegan, plus non-vegan travellers in the group</option>
+<option data-i18n="t195" value="Vegan and gluten-free">Vegan and gluten-free</option>
+<option data-i18n="t196" value="Vegan with other allergies — noted below">Vegan with other allergies — noted below</option>
+<option data-i18n="t197" value="Vegetarian, dairy is fine">Vegetarian, dairy is fine</option>
+</select>
+<span class="err" data-err="f-diet"></span>
+</div>
+<div class="field full">
+<label data-i18n="t198" for="f-notes">Allergies, mobility, kids, anything you want me to know <span class="opt">optional</span></label>
+<textarea id="f-notes" name="notes" placeholder="Severe peanut allergy. Two adults, one 5-year-old. We’d love a market and something with noodles."></textarea>
+<span class="err" data-err="f-notes"></span>
+</div>
+<input aria-hidden="true" autocomplete="off" class="hp" id="f-honey" name="_honey" tabindex="-1" type="text"/>
+<div class="form-actions">
+<button class="btn btn-primary" data-i18n="t199" id="submitBtn" type="submit">Send my request</button>
+<p class="form-note" data-i18n="t200" id="formNote">Nothing is charged and no card is asked for. You will get a written itinerary and a price first.</p>
+</div>
+<div class="sent" hidden="" id="sent">
+<div class="sent-top">
+<h3 data-i18n="t201">
+<svg aria-hidden="true" class="tick" viewbox="0 0 24 24">
+<circle cx="12" cy="12" fill="currentColor" opacity=".15" r="11"></circle>
+<path d="M7 12.4l3.3 3.3L17.2 8.8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path>
+</svg>
               Request sent
             </h3>
-            <code id="sentRef"></code>
-          </div>
-          <p>I have it. I will reply to <strong id="sentEmail"></strong> within 24 hours &mdash; usually much sooner &mdash; with the exact stops, a price for your group and answers to anything you asked. Keep the reference above if you need to chase me.</p>
-          <details>
-            <summary>See what you sent</summary>
-            <pre id="sentBody"></pre>
-          </details>
-        </div>
-
-        <div class="receipt" id="receipt" hidden>
-          <div class="receipt-head">
-            <h3>Your booking request</h3>
-            <code id="ref"></code>
-          </div>
-          <p class="warn" id="receiptWarn" hidden></p>
-          <pre id="summary"></pre>
-          <div class="receipt-actions">
-            <button class="btn btn-primary btn-sm" type="button" id="copyBtn">Copy request</button>
-            <a class="btn btn-ghost btn-sm" id="mailBtn" href="#" target="_blank" rel="noopener">Open in email</a>
-            <span class="ok" id="copyOk" hidden>Copied &mdash; paste it into an email or a message to me.</span>
-          </div>
-        </div>
-      </form>
-
-      <aside class="aside">
-        <h3>What happens next</h3>
-        <ol>
-          <li>I read your request and check the date against my calendar and the restaurants’ closing days.</li>
-          <li>You get a written itinerary with the exact stops, a price for your group, and a deposit link.</li>
-          <li>Pay 30% to hold the date. The balance is due on the day.</li>
-          <li>The week before, I message you with the weather plan and where to meet.</li>
-        </ol>
-        <div class="contact">
-          <span><strong>Email</strong> &nbsp;<a href="mailto:kjysmu@gmail.com">kjysmu@gmail.com</a></span>
-          <span><strong>KakaoTalk</strong> &nbsp;@manjoktour</span>
-          <span><strong>Instagram</strong> &nbsp;@manjoktour</span>
-          <span style="color:var(--faint);font-size:13px">Seoul is UTC+9. I answer within 24 hours, usually far sooner.</span>
-        </div>
-      </aside>
-    </div>
-  </div>
+<code id="sentRef"></code>
+</div>
+<p data-i18n="t202">I have it. I will reply to <strong id="sentEmail"></strong> within 24 hours — usually much sooner — with the exact stops, a price for your group and answers to anything you asked. Keep the reference above if you need to chase me.</p>
+<details>
+<summary data-i18n="t203">See what you sent</summary>
+<pre id="sentBody"></pre>
+</details>
+</div>
+<div class="receipt" hidden="" id="receipt">
+<div class="receipt-head">
+<h3 data-i18n="t204">Your booking request</h3>
+<code id="ref"></code>
+</div>
+<p class="warn" hidden="" id="receiptWarn"></p>
+<pre id="summary"></pre>
+<div class="receipt-actions">
+<button class="btn btn-primary btn-sm" data-i18n="t205" id="copyBtn" type="button">Copy request</button>
+<a class="btn btn-ghost btn-sm" data-i18n="b05" href="#" id="mailBtn" rel="noopener" target="_blank">Open in email</a>
+<span class="ok" data-i18n="t206" hidden="" id="copyOk">Copied — paste it into an email or a message to me.</span>
+</div>
+</div>
+</form>
+<aside class="aside">
+<h3 data-i18n="t207">What happens next</h3>
+<ol>
+<li data-i18n="t208">I read your request and check the date against my calendar and the restaurants’ closing days.</li>
+<li data-i18n="t209">You get a written itinerary with the exact stops, a price for your group, and a deposit link.</li>
+<li data-i18n="t210">Pay 30% to hold the date. The balance is due on the day.</li>
+<li data-i18n="t211">The week before, I message you with the weather plan and where to meet.</li>
+</ol>
+<div class="contact">
+<span data-i18n="t212"><strong>Email</strong>  <a href="mailto:kjysmu@gmail.com">kjysmu@gmail.com</a></span>
+<span data-i18n="t213"><strong>KakaoTalk</strong>  @manjoktour</span>
+<span data-i18n="t214"><strong>Instagram</strong>  @manjoktour</span>
+<span data-i18n="t215" style="color:var(--faint);font-size:13px">Seoul is UTC+9. I answer within 24 hours, usually far sooner.</span>
+</div>
+</aside>
+</div>
+</div>
 </section>
-
 </main>
-
 <footer class="foot">
-  <div class="wrap">
-    <div class="foot-in">
-      <div class="foot-brand">
-        <a class="brand" href="#top">
-          <span class="mark" aria-hidden="true">만</span>
-          <span><span class="brand-name">Manjok Tour</span><span class="brand-sub">Vegan Seoul</span></span>
-        </a>
-        <p>Private, fully plant-based guided tours of Seoul, run by one person who eats this way himself.</p>
-      </div>
-      <dl>
-        <div><dt>Contact</dt><dd><a href="mailto:kjysmu@gmail.com">kjysmu@gmail.com</a></dd></div>
-        <div><dt>Messenger</dt><dd>KakaoTalk @manjoktour</dd></div>
-      </dl>
-      <dl>
-        <div><dt>Tours</dt><dd><a href="#tours">All four routes</a></dd></div>
-        <div><dt>Booking</dt><dd><a href="#book">Request a date</a></dd></div>
-        <div><dt>Questions</dt><dd><a href="#faq">FAQ</a></dd></div>
-      </dl>
-    </div>
-    <div class="foot-legal">
-      <span>&copy; <span id="yr">2026</span> Manjok Tour &middot; <span lang="ko">만족 투어</span></span>
-      <span>Seoul, Republic of Korea</span>
-      <span>Restaurant line-ups vary by season, closing days and availability.</span>
-    </div>
-  </div>
+<div class="wrap">
+<div class="foot-in">
+<div class="foot-brand">
+<a class="brand" href="#top">
+<span aria-hidden="true" class="mark">만</span>
+<span><span class="brand-name">Manjok Tour</span><span class="brand-sub">Vegan Seoul</span></span>
+</a>
+<p data-i18n="t216">Private, fully plant-based guided tours of Seoul, run by one person who eats this way himself.</p>
+</div>
+<dl>
+<div><dt data-i18n="t217">Contact</dt><dd data-i18n="t218"><a href="mailto:kjysmu@gmail.com">kjysmu@gmail.com</a></dd></div>
+<div><dt data-i18n="t219">Messenger</dt><dd data-i18n="t220">KakaoTalk @manjoktour</dd></div>
+</dl>
+<dl>
+<div><dt data-i18n="t221">Tours</dt><dd data-i18n="t222"><a href="#tours">All four routes</a></dd></div>
+<div><dt data-i18n="t223">Booking</dt><dd data-i18n="t224"><a href="#book">Request a date</a></dd></div>
+<div><dt data-i18n="t225">Questions</dt><dd data-i18n="t226"><a href="#faq">FAQ</a></dd></div>
+</dl>
+</div>
+<div class="foot-legal">
+<span data-i18n="t227">© <span id="yr">2026</span> Manjok Tour · 만족 투어</span>
+<span data-i18n="t228">Seoul, Republic of Korea</span>
+<span data-i18n="t229">Restaurant line-ups vary by season, closing days and availability.</span>
+</div>
+</div>
 </footer>
-
 <script>
 (function(){
   "use strict";
@@ -1155,6 +1328,78 @@ img{max-width:100%}
   }
   track.appendChild(buildSet(false));
   track.appendChild(buildSet(true));
+
+  var mapShow = null, currentRoute = "fullday";
+
+  /* ---- route map ---- */
+  (function(){
+    var frame = document.querySelector(".map-frame");
+    if (!frame) return;
+    var note = document.getElementById("mapNote");
+    var NOTES = {
+      en: {
+        palace:  "Four stops inside one square kilometre of the old city. You walk all of it — the only wheels involved are the ones that bring you to the gate.",
+        fullday: "North to south across old Seoul, over Namsan, and down into Itaewon. Two short subway hops; everything else on foot, at your pace.",
+        night:   "Five tables inside a fifteen-minute walk. Nothing on this route needs a taxi, which is very much the point at eleven at night.",
+        custom:  "Anywhere in this frame, and plenty outside it — Seongsu's warehouse cafés, a DMZ day, a temple stay up in the mountains."
+      },
+      ko: {
+        palace:  "옛 도심 1제곱킬로미터 안에 네 곳이 다 있습니다. 전부 걸어서 다니고, 바퀴가 쓰이는 건 손님을 문 앞까지 모셔다 주는 것뿐입니다.",
+        fullday: "옛 서울을 북에서 남으로 가로질러 남산을 넘고 이태원으로 내려갑니다. 지하철은 짧게 두 번, 나머지는 손님 속도에 맞춰 걷습니다.",
+        night:   "걸어서 십오 분 안에 다섯 상. 이 코스에 택시가 필요한 구간은 없고, 밤 열한 시에는 그게 꽤 중요합니다.",
+        custom:  "이 지도 안 어디든, 그리고 밖으로도 얼마든지 — 성수동 창고 카페, DMZ 당일치기, 산속 템플스테이까지."
+      }
+    };
+    var btns = [].slice.call(document.querySelectorAll(".map-btn"));
+    function show(key){
+      btns.forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-go") === key)); });
+      document.querySelectorAll(".route").forEach(function(r){
+        r.classList.toggle("on", r.getAttribute("data-route") === key);
+      });
+      currentRoute = key;
+      if (note) note.textContent = (NOTES[LANG] || NOTES.en)[key] || "";
+    }
+    btns.forEach(function(b){
+      b.addEventListener("click", function(){ show(b.getAttribute("data-go")); });
+    });
+    mapShow = show;
+    show("fullday");
+  })();
+
+  /* ---- mobile menu ---- */
+  (function(){
+    var btn = document.getElementById("navToggle");
+    var panel = document.getElementById("navPanel");
+    if (!btn || !panel) return;
+    function setOpen(open){
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      panel.hidden = !open;
+    }
+    btn.addEventListener("click", function(){
+      setOpen(btn.getAttribute("aria-expanded") !== "true");
+    });
+    panel.addEventListener("click", function(e){
+      if (e.target.tagName === "A") setOpen(false);
+    });
+    document.addEventListener("keydown", function(e){
+      if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true"){
+        setOpen(false); btn.focus();
+      }
+    });
+    window.addEventListener("resize", function(){
+      if (window.innerWidth > 880) setOpen(false);
+    });
+  })();
+
+  /* ---- the sticky booking bar steps aside once the form is on screen ---- */
+  (function(){
+    var bar = document.getElementById("mobileBar");
+    var book = document.getElementById("book");
+    if (!bar || !book || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ bar.classList.toggle("away", en.isIntersecting); });
+    }, {rootMargin: "0px 0px -35% 0px"}).observe(book);
+  })();
 
   /* ---- photo slots: a slot only appears once its file really loads ---- */
   (function(){
@@ -1206,11 +1451,11 @@ img{max-width:100%}
     btn.addEventListener("click", function(){
       var src = document.getElementById(btn.getAttribute("data-copy"));
       copyText(src.textContent.trim()).then(function(){
-        btn.textContent = "Copied";
-        setTimeout(function(){ btn.textContent = original; }, 1800);
+        btn.textContent = T.copied;
+        setTimeout(function(){ btn.textContent = T.copyKo; }, 1800);
       }).catch(function(){
-        btn.textContent = "Select it and copy by hand";
-        setTimeout(function(){ btn.textContent = original; }, 2600);
+        btn.textContent = T.copyManual;
+        setTimeout(function(){ btn.textContent = T.copyKo; }, 2600);
       });
     });
   });
@@ -1219,9 +1464,10 @@ img{max-width:100%}
   var tourSel = document.getElementById("f-tour");
   document.querySelectorAll("[data-pick]").forEach(function(a){
     a.addEventListener("click", function(){
-      var want = a.getAttribute("data-pick").replace(/&amp;/g,"&");
+      var want = a.getAttribute("data-pick").replace(/&amp;/g,"&").trim();
       for (var i=0;i<tourSel.options.length;i++){
-        if (tourSel.options[i].text.trim() === want.trim()){ tourSel.selectedIndex = i; break; }
+        var o = tourSel.options[i];
+        if ((o.value || o.text).trim() === want){ tourSel.selectedIndex = i; break; }
       }
     });
   });
@@ -1250,17 +1496,82 @@ img{max-width:100%}
   var sentBody = document.getElementById("sentBody");
   var sentEmail= document.getElementById("sentEmail");
   var honey    = document.getElementById("f-honey");
+  var langBtn  = document.getElementById("langBtn");
   var EMAIL    = "kjysmu@gmail.com";
+  var LANG     = "en";
+  var EN_ORIG  = {};
+  var lastGuestEmail = "";
+  var I18N_KO  = {"t001": "<b>소규모, 전부 비건</b>문의는 무료입니다", "t002": "프라이빗 비건 투어 · 서울", "t003": "한국은 비건에게<br/>힘들다고 들으셨죠. <span class=\"turn\"> 혼자일 때만 그렇습니다. <svg aria-hidden=\"true\" class=\"squig\" preserveaspectratio=\"none\" viewbox=\"0 0 320 13\">\n<path d=\"M2 9 C 40 2, 62 12, 100 6 S 168 1, 206 8 S 278 3, 318 6\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"3.5\"></path>\n</svg> </span>", "t004": "저는 <strong>큰만족</strong>입니다 — 비건으로 사는 서울 가이드고, 적은 인원과 궁궐과 한옥 뒷골목을 걷다가 <strong>제대로 먹여 주는 식당</strong>에 앉힙니다. 조계사 건너편의 사찰음식, 이태원의 비건 짜장면, 익선동의 크루아상. 안내는 영어로 하고, 육수를 묻는 일은 제가 합니다.", "t005": "100% 식물성", "t006": "최대 6인", "t007": "영어 안내", "t008": "알러지 대응", "t009": "72시간 전 무료 취소", "t010": "“채식”이라는 말에 숨는 네 가지", "t011": "<span class=\"term\">육수 <span class=\"sr\">yuksu</span></span><span class=\"why\">멸치나 사골로 낸 국물. 국, 찌개, 면 육수에 거의 다 들어갑니다. 채소로만 만든 것처럼 보이는 메뉴도 예외가 아닙니다.</span>", "t012": "<span class=\"term\">젓갈</span><span class=\"why\">새우나 멸치를 소금에 삭힌 것. 대부분의 김치에 들어가는데, 그 김치는 주문하지 않아도 상에 올라옵니다.</span>", "t013": "<span class=\"term\">어묵</span><span class=\"why\">생선살로 만든 반죽. 떡볶이에 기본으로 들어가고, 길거리 꼬치의 기본값입니다.</span>", "t014": "<span class=\"term\">지단</span><span class=\"why\">달걀 고명. 비빔밥과 냉면 위에 올라가지만 메뉴판에는 적히지 않습니다.</span>", "t015": "투어에서 들르는 식당 일부", "t016": "투어", "t017": "하루를 보내는 네 가지 방법", "t018": "소규모로만 다니기 때문에 속도는 손님이 정합니다. 아래 코스는 모두 요청 시 진행되고, 낮잠이든 소나기든 지쳐버린 아이든 그날 사정에 맞춰 휘어집니다.", "t019": "궁궐과 사찰음식 한 상", "t020": "반나절", "t021": "5시간", "t022": "2~6인", "t023": "오전", "t024": "1인", "t025": "서울에서 가장 오래되고 가장 조용한 얼굴을 보고, 사찰음식 코스로 마무리합니다. 스님들이 천오백 년에 걸쳐 다듬어 온, 이 나라 최초의 비건 요리입니다.", "t026": "경복궁", "t027": "수문장 교대", "t028": "북촌 뒷골목", "t029": "조계사", "t030": "사찰음식 점심", "t031": "인사동 찻집", "t032": "가장 많이 예약", "t033": "서울 하루, 전부 식물성", "t034": "종일", "t035": "9~10시간", "t036": "2~6인", "t037": "식사 2회", "t038": "1인", "t039": "하루에 도시 전체를, 세 끼 깊이로. 서울에서 자유로운 날이 딱 하루뿐이고 그 하루가 아깝지 않길 바란다면 제가 고를 코스입니다.", "t040": "오전 궁궐", "t041": "비건 한식 점심", "t042": "익선동 골목", "t043": "청계천", "t044": "노을의 남산", "t045": "이태원 저녁", "t046": "밤의 다섯 상", "t047": "저녁", "t048": "4시간", "t049": "2~8인", "t050": "식사 포함", "t051": "1인", "t052": "연남동과 홍대 사이 다섯 곳, 전부 비건이고 어느 하나 타협이 아닙니다. 서서도 먹고 앉아서도 먹고, 마지막은 단 것으로 끝냅니다.", "t053": "비건 떡볶이", "t054": "비건 중식", "t055": "비건 베이커리", "t056": "막걸리집", "t057": "디저트", "t058": "연트럴파크", "t059": "맞춤 설계", "t060": "3시간부터 며칠까지", "t061": "프라이빗", "t062": "인원 제한 없음", "t063": "시간당, 팀당", "t064": "무엇을 원하시는지 말해 주시면 제가 동선을 그립니다. 자주 있는 요청은 성수동 창고 카페, 템플스테이, 시장 나들이, 쿠킹 클래스, 그리고 점심이 햄 샌드위치가 아닌 DMZ 당일치기입니다.", "t065": "여러 날 일정", "t066": "성수 · 서울숲", "t067": "쿠킹 클래스", "t068": "템플스테이", "t069": "DMZ 당일", "t070": "아이 · 유모차", "t071": "어디를 가나", "t072": "네 개의 코스, 한 장의 지도", "t073": "서울 도심을 실제 축척으로 그렸습니다. 투어를 골라 보시면 어느 땅을 밟는지, 그리고 그중 지하철에 쓰는 시간이 얼마나 적은지 보입니다.", "t074": "궁궐과 사찰음식 한 상 <small>반나절</small>", "t075": "서울 하루, 전부 식물성 <small>종일</small>", "t076": "밤의 다섯 상 <small>저녁</small>", "t077": "맞춤 설계 <small>프라이빗</small>", "t078": "시간별로", "t079": "종일 코스의 하루", "t080": "<em>서울 하루, 전부 식물성</em>의 실제 모양입니다. 계절과 날씨, 그리고 얼마나 오래 앉아 있고 싶으신지에 따라 시각은 움직이지만 리듬은 그대로입니다. 걷고, 제대로 먹고, 다시 걷고, 다시 제대로 먹습니다.", "t081": "<time datetime=\"09:30\">09:30</time> <h4>호텔 로비에서 만납니다</h4> <p>종로, 명동, 홍대, 이태원 어디든 갑니다. 더 먼 곳이면 지하철역에서 뵙는 편이 낫습니다.</p>", "t082": "<time datetime=\"10:00\">10:00</time> <h4>경복궁</h4> <p>광화문으로 들어가 수문장 교대를 보고, 근정전과 연못 위 경회루로. 다들 사진만 찍고 지나가지만 앉아 볼 만한 자리입니다.</p>", "t083": "<time datetime=\"11:15\">11:15</time> <h4>북촌, 사람 없는 골목으로</h4> <p>육백 년 된 한옥 지붕선. 주민들이 실제로 사는 동네라 조용히, 사는 쪽 골목으로 걷습니다.</p>", "t084": "<time datetime=\"12:30\">12:30</time> <h4>점심 — 인사동 사찰음식</h4> <p>제철 산나물과 직접 담근 장, 그리고 밥으로 이어지는 좌식 코스. 그날 사정과 식욕에 따라 산촌이나 오세계향으로 갑니다.</p>", "t085": "<time datetime=\"14:00\">14:00</time> <h4>조계사, 그리고 찻집</h4> <p>연등이 덮인 마당과 오백 년 된 백송을 보고, 인사동 큰길에서 비껴난 나무 방에서 들꽃차나 대추차를 마십니다.</p>", "t086": "<time datetime=\"15:15\">15:15</time> <h4>익선동과 비건 베이커리</h4> <p>1930년대 한옥 골목이 서울에서 가장 좁은 커피 골목이 된 곳. 여기 크루아상은 제대로 맛있고 제대로 식물성입니다.</p>", "t087": "<time datetime=\"16:45\">16:45</time> <h4>청계천에서 남산으로</h4> <p>도심을 빠져나오는 물길을 따라 걷고, 케이블카로 산에 올라 하루 중 서울이 가장 예쁜 시간을 봅니다.</p>", "t088": "<time datetime=\"18:00\">18:00</time> <h4>저녁 — 이태원</h4> <p>비건 중식으로 짜장면, 탕수육, 만두까지 상을 가득. 구워 먹고 싶으시면 한국식 쌈밥으로 바꿔도 됩니다.</p>", "t089": "<time datetime=\"19:30\">19:30</time> <h4>호텔로</h4> <p>아니면 더 있을 만한 술집까지 모셔다 드리고, 남은 여행 동안 쓸 목록을 드립니다.</p>", "t090": "사진", "t091": "우리가 걷는 서울", "t092": "궁궐과 뒷골목과 밥상 — 대체로 종일 코스가 만나는 순서대로.", "t093": "가져가세요", "t094": "주머니에 넣고 다닐 두 문장", "t095": "저 없이 드시는 끼니를 위해서입니다. 한국어 문장을 휴대폰으로 보여 주세요. 주방이 실제로 답할 수 있을 만큼 구체적입니다. “저는 채식해요”는 그렇지 않습니다.", "t096": "저는 비건이에요. 고기, 생선, 계란, 우유, 젓갈, 육수 다 못 먹어요.", "t097": "Jeoneun bigeon-ieyo. Gogi, saengseon, gyeran, uyu, jeotgal, yuksu da mot meogeoyo.", "t098": "저는 비건입니다. 고기, 생선, 달걀, 유제품, 젓갈, 그리고 고기나 생선으로 낸 육수를 먹지 못합니다.", "t099": "한국어 복사", "t100": "이 음식에 육수나 젓갈이 들어가나요?", "t101": "I eumsig-e yuksu-na jeotgal-i deureo-ganayo?", "t102": "이 음식에 고기나 생선 육수, 또는 젓갈이 들어가는지 묻는 문장입니다. 한국 식당에서 던질 수 있는 가장 유용한 질문 하나입니다.", "t103": "한국어 복사", "t104": "어디서 먹나", "t105": "동네별 밥상", "t106": "고정된 메뉴가 아니라 계속 손보는 목록입니다. 어디에 앉을지는 요일과 계절, 그리고 무엇이 당기신다고 말씀하시는지에 따라 달라집니다. 나서기 전에 영업 여부는 제가 확인합니다.", "t107": "인사동 · 종로 <span class=\"kr\">Insadong &amp; Jongno</span>", "t108": "궁궐과 절, 그리고 이 나라에서 가장 오래된 식물성 요리.", "t109": "<b>산촌 <span class=\"kr\">Sanchon</span></b><span class=\"desc\">큰길에서 비껴난 나무 방의 사찰음식 코스. 긴 점심, 작은 그릇 여럿.</span>", "t110": "<b>발우공양 <span class=\"kr\">Balwoo Gongyang</span></b><span class=\"desc\">조계사 건너편, 미쉐린 스타를 받은 사찰음식. 몇 주 전 예약이 필요한데 제가 합니다.</span>", "t111": "<b>오세계향 <span class=\"kr\">Osegyehyang</span></b><span class=\"desc\">완전 비건 한식. 두부찌개, 김치만두 튀김, 매콤달콤한 콩고기.</span>", "t112": "<b>마루 자연식 김밥 <span class=\"kr\">Maru Kimbap</span></b><span class=\"desc\">비건 김밥과 생선 없는 어묵, 떡볶이. 싸고 빠르고 훌륭합니다.</span>", "t113": "<b>비건인사 <span class=\"kr\">Vegan Insa</span></b><span class=\"desc\">떡국, 튀긴 식물성 치킨, 비건 달걀을 올린 비빔밥. 익선동에 있습니다.</span>", "t114": "이태원 · 용산 <span class=\"kr\">Itaewon &amp; Yongsan</span>", "t115": "한쪽에는 남산, 다른 쪽에는 서울에서 가장 국제적인 식탁.", "t116": "<b>카모플라쥬 <span class=\"kr\">Camouflage</span></b><span class=\"desc\">완전 비건 중식. 오렌지 치킨, 궁보계정, 그것만으로 찾아갈 만한 볶음밥.</span>", "t117": "<b>ALT.a</b><span class=\"desc\">비건 중식당. 짜장면, 짬뽕, 만두. 마음이 편해지는 한 끼.</span>", "t118": "<b>플랜트 <span class=\"kr\">Plant Cafe</span></b><span class=\"desc\">많은 사람에게 시작점이 된 곳. 버거, 랩, 제대로 된 디저트 진열장.</span>", "t119": "<b>베지투스 <span class=\"kr\">Vegetus</span></b><span class=\"desc\">해방촌의 렌틸 패티 버거. 남산으로 올라가는 언덕에 있습니다.</span>", "t120": "<b>바이토푸 <span class=\"kr\">byTOFU</span></b><span class=\"desc\">두부 볼과 달걀 없는 샌드위치. 오래 걷기 전 가벼운 점심으로 좋습니다.</span>", "t121": "연남동 · 홍대 <span class=\"kr\">Yeonnam &amp; Hongdae</span>", "t122": "밤 코스가 지나는 동네. 공원 벤치, 인디 음악, 빵집.", "t123": "<b>플랜트 연남 <span class=\"kr\">Plant Cafe Yeonnam</span></b><span class=\"desc\">연트럴파크 지점. 입구에 베이커리 카운터가 있습니다.</span>", "t124": "<b>URT</b><span class=\"desc\">비건 레스토랑 겸 베이커리. 피스타치오 초콜릿 크루아상, 토마토 바질 데니시.</span>", "t125": "<b>For Four Bread</b><span class=\"desc\">완전 비건 아티장 베이커리. 마들렌, 로우 치즈케이크, 글루텐프리도 일부.</span>", "t126": "<b>늘담 <span class=\"kr\">Nuldam Space</span></b><span class=\"desc\">비건 크루아상과 크로플. 경복궁 근처와 해방촌에 지점이 있습니다.</span>", "t127": "<b>Veganique</b><span class=\"desc\">이대 근처의 브라우니, 케이크, 우유 없는 밀크티. 돌아오는 길에 들를 만합니다.</span>", "t128": "가이드 소개", "t129": "한 사람, 그리고 매번 그 사람입니다", "t130": "가이드", "t131": "큰만족 <span class=\"kr\">Keun Manjok</span>", "t132": "거주", "t133": "서울 — 여기서 태어나 아직 여기 삽니다", "t134": "언어", "t135": "영어, 한국어", "t136": "인원", "t137": "두 명에서 여섯 명, 그 이상은 받지 않습니다", "t138": "이렇게 먹은 기간", "t139": "손님이 할 실수를 제가 다 해 본 만큼", "t140": "<em>만족</em><span class=\"kr\">(滿足)</span>은 충분히, 그리고 제대로 된 것으로 채워졌을 때의 느낌입니다. 친구들이 저를 <em>큰만족</em>이라 부르기 시작했고, 그게 하도 붙어 버려서 결국 상호로 삼았습니다.", "t141": "한국 밥상에서 배고픈 채로 일어설 이유는 없고, 휴가를 종업원 심문에 쓸 이유도 없습니다.", "t142": "어느 주방이 정말로 육수 없이 조리해 주는지, 어느 김치가 젓갈 없이 담근 것인지, 어느 셰프가 견과 알러지 손님을 위해 같은 요리를 다섯 번째로 다시 만들어 주는지 — 몇 년에 걸쳐 알아냈습니다. 이런 건 블로그 글 한 편에 담기지 않습니다. 가게가 열고 닫히면서 몇 달마다 바뀌니까요. 그래서 글 대신 같이 걷습니다.", "t143": "첫 메일부터 마지막 코스까지 같은 가이드가 함께합니다. 당일 아침에 모르는 사람을 배정하는 예약 데스크가 아닙니다. 그쪽 시간으로 밤 11시에 질문을 보내셔도, 답하는 사람은 접니다.", "t144": "예상 밖은 없게", "t145": "가격에 포함된 것", "t146": "모든 투어에 포함", "t147": "<i>+</i><span>일행만을 위한 프라이빗 영어 가이드</span>", "t148": "<i>+</i><span>코스에 적힌 모든 식사. 주문과 확인은 제가 합니다</span>", "t149": "<i>+</i><span>일정에 있는 궁궐·사찰·박물관 입장료</span>", "t150": "<i>+</i><span>함께 다니는 동안의 지하철·버스·케이블카 요금</span>", "t151": "<i>+</i><span>식당 예약. 몇 달 전에 마감되는 곳까지 포함합니다</span>", "t152": "<i>+</i><span>남은 여행을 위해, 숙소 근처 비건 식당 목록을 적어 드립니다</span>", "t153": "포함되지 않는 것", "t154": "<i>−</i><span>호텔·공항 이동</span>", "t155": "<i>−</i><span>밤 코스의 시음 잔을 넘어서는 주류</span>", "t156": "<i>−</i><span>쇼핑, 기념품, 그리고 익선동에서 못 참고 사시는 것들</span>", "t157": "<i>−</i><span>여행자 보험</span>", "t158": "<i>−</i><span>팁 — 한국에서는 관례가 아니고, 제 투어에서는 받지 않습니다</span>", "t159": "예약 전에", "t160": "실제로 많이 받는 질문", "t161": "정말 전부 비건인가요, 아니면 “비건 프렌들리”인가요?", "t162": "제가 드리는 것은 전부 비건입니다. 앉는 식당 중 일부는 완전 비건 주방이고, 몇 곳은 육수·달걀·젓갈 없이 무엇을 만들 수 있는지 제가 정확히 파악해 둔, 셰프가 저를 아는 일반 한식당입니다. 후자의 경우 제가 상 전체를 주문하고 조리 전에 한국어로 주방에 확인합니다.", "t163": "알러지도 있습니다 — 견과, 글루텐, 콩.", "t164": "예약 폼에 적어 주시면 그에 맞춰 동선을 짭니다. 한식에서 어려운 건 콩인데, 계획이 좀 필요할 뿐 충분히 가능합니다. 글루텐프리는 오히려 수월합니다. 주식이 쌀이고, 비건 베이커리 몇 곳은 글루텐프리 라인을 냅니다. 당일 아침보다는 2주 전에 아는 편이 낫지만, 그날 더 어려운 상황도 해결해 봤습니다.", "t165": "일행 절반은 비건이 아닙니다. 괜찮을까요?", "t166": "괜찮습니다. 오히려 제 예약의 절반 이상이 그런 경우입니다. 저희가 가는 식당은 누구도 남의 식단을 억지로 먹는다고 느끼지 않을 만큼 맛이 좋습니다. 식당을 그렇게 고르는 이유가 바로 그것입니다. 비건이 아닌 일행이 한국식 고기구이도 원하시면, 어디로 가서 어떻게 주문하면 되는지 알려 드립니다.", "t167": "비가 오면 어떻게 되나요?", "t168": "그대로 갑니다. 대신 동선을 바꿉니다. 지붕 있는 시장, 한옥 카페, 박물관, 지하상가, 그리고 더 긴 점심. 비 오는 서울은 웬만한 도시의 맑은 날보다 낫습니다. 태풍 특보가 내리면 일정을 옮기거나 전액 환불해 드립니다.", "t169": "결제는 어떻게, 언제 하나요?", "t170": "아래로 요청을 보내 주시면 확정 일정과 결제 링크를 회신합니다. 30% 예약금으로 날짜가 확보되고, 잔금은 당일에 현금이나 계좌이체로 받습니다. 72시간 이전에 취소하시면 예약금은 전액 돌려드립니다.", "t171": "아이도 갈 수 있나요?", "t172": "물론입니다. 6세 이하는 무료, 7~12세는 반값이고, 속도를 아이에게 맞춥니다. 코스를 줄이고 공원을 늘리고, 음식도 아이가 실제로 먹는 쪽으로 이끕니다. 유모차는 북촌의 가장 가파른 골목만 빼면 어느 코스에서도 괜찮고, 그 골목은 건너뛸 수 있습니다.", "t173": "인원이 더 많아도 되나요?", "t174": "도보 투어는 여섯 명에서 끊습니다. 그보다 많으면 모두의 질문이 제 귀에 닿지 않고, 식당도 한 테이블에 앉히지 못합니다. 8~15명이면 믿는 가이드를 한 명 더 불러 나눠 다니다가 식사 때 합칩니다. 문의하시면 견적을 드립니다.", "t175": "서울 밖으로도 가시나요?", "t176": "DMZ, 수원 화성, 강원도 템플스테이 당일치기는 갑니다. 전부 <em>맞춤 설계</em>로 진행합니다. 부산이나 전주 같은 다른 도시 일정은 제가 짜 드리되 그곳에서 제가 아는 사람에게 넘깁니다. 서울만큼 안다고 말하고 싶지는 않아서요.", "t177": "날짜 잡기", "t178": "언제 오시는지 알려 주세요", "t179": "지금 결제되는 것은 없습니다. 이것만 채워 주시면 일정표와 일행 기준 가격, 그리고 걱정되시는 부분에 대한 답을 보내 드립니다. 보통 몇 시간 안에 갑니다.", "t180": "성함", "t181": "이메일", "t182": "어느 투어", "t183": "서울 하루, 전부 식물성 — 종일", "t184": "궁궐과 사찰음식 한 상 — 반나절", "t185": "밤의 다섯 상 — 저녁", "t186": "맞춤 설계 — 커스텀", "t187": "아직 못 정했어요 — 추천해 주세요", "t188": "희망 날짜", "t189": "예비 날짜 <span class=\"opt\">선택</span>", "t190": "인원", "t191": "숙소 위치 <span class=\"opt\">선택</span>", "t192": "식단은 어느 정도로 지켜야 하나요?", "t193": "전원 비건", "t194": "비건, 그리고 비건이 아닌 일행 포함", "t195": "비건 + 글루텐프리", "t196": "비건 + 다른 알러지 — 아래에 적음", "t197": "채식, 유제품은 괜찮음", "t198": "알러지, 거동, 아이, 그 밖에 알아야 할 것 <span class=\"opt\">선택</span>", "t199": "요청 보내기", "t200": "결제되는 것도, 카드를 묻는 것도 없습니다. 일정표와 가격을 먼저 받아 보십니다.", "t201": "<svg aria-hidden=\"true\" class=\"tick\" viewbox=\"0 0 24 24\">\n<circle cx=\"12\" cy=\"12\" fill=\"currentColor\" opacity=\".15\" r=\"11\"></circle>\n<path d=\"M7 12.4l3.3 3.3L17.2 8.8\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\"></path>\n</svg> 요청이 전송되었습니다", "t202": "잘 받았습니다. <strong id=\"sentEmail\"></strong>로 24시간 안에 — 보통 훨씬 빨리 — 정확한 코스와 일행 기준 가격, 그리고 물어보신 것들에 대한 답을 보내 드립니다. 저를 재촉하실 일이 있으면 위의 접수번호를 남겨 두세요.", "t203": "보낸 내용 보기", "t204": "예약 요청서", "t205": "요청서 복사", "t206": "복사했습니다 — 메일이나 메시지에 붙여 넣으세요.", "t207": "이후 절차", "t208": "요청을 읽고 제 일정과 식당들의 휴무일에 날짜를 맞춰 봅니다.", "t209": "정확한 코스와 일행 기준 가격, 예약금 링크가 담긴 일정표를 보내 드립니다.", "t210": "30%를 결제하시면 날짜가 확보됩니다. 잔금은 당일에 받습니다.", "t211": "출발 한 주 전, 날씨 대비 계획과 만날 장소를 알려 드립니다.", "t212": "<strong>이메일</strong> <a href=\"mailto:kjysmu@gmail.com\">kjysmu@gmail.com</a>", "t213": "<strong>카카오톡</strong> @manjoktour", "t214": "<strong>인스타그램</strong> @manjoktour", "t215": "서울은 UTC+9입니다. 24시간 안에, 보통 훨씬 빨리 답합니다.", "t216": "서울의 프라이빗 비건 가이드 투어. 직접 그렇게 먹는 한 사람이 운영합니다.", "t217": "연락처", "t218": "<a href=\"mailto:kjysmu@gmail.com\">kjysmu@gmail.com</a>", "t219": "메신저", "t220": "카카오톡 @manjoktour", "t221": "투어", "t222": "<a href=\"#tours\">네 개의 코스</a>", "t223": "예약", "t224": "<a href=\"#book\">날짜 요청하기</a>", "t225": "문의", "t226": "<a href=\"#faq\">자주 묻는 질문</a>", "t227": "© <span id=\"yr\">2026</span> 만족 투어 · Manjok Tour", "t228": "대한민국 서울", "t229": "식당 구성은 계절, 휴무일, 예약 가능 여부에 따라 달라집니다.", "n01": "투어", "n02": "어디를 가나", "n03": "하루 일정", "n04": "어디서 먹나", "n05": "가이드", "n06": "자주 묻는 질문", "n07": "투어", "n08": "어디를 가나", "n09": "하루 일정", "n10": "어디서 먹나", "n11": "가이드", "n12": "자주 묻는 질문", "b01": "예약하기", "b02": "예약하기", "b03": "투어 예약하기", "b04": "네 가지 투어 보기", "b05": "메일 앱으로 열기", "b06": "이 투어 예약하기", "b07": "이 투어 예약하기", "b08": "이 투어 예약하기", "b09": "일정 문의하기", "b90": "메뉴", "x01": "이 목록은 매 식당에서, 주문하기 전에 제가 대신 확인하는 것들입니다.", "x02": "₩45,000부터"};
 
   /* Delivery endpoint. Empty = the page only formats the request and lets the
      guest copy it or open it in their mail app. Set = the request is posted
      straight through, with the copy/mail route kept as the fallback. */
   var FORM_ENDPOINT = "https://formsubmit.co/ajax/kjysmu@gmail.com";
 
-  if (!FORM_ENDPOINT){
-    submitBtn.textContent = "Prepare my request";
-    formNote.textContent  = "This builds your request below — copy it, or open it in your mail app. Nothing is sent until you do.";
+  var RT = {
+    en: {
+      prepare:"Prepare my request", send:"Send my request", sending:"Sending…",
+      copyReq:"Copy request", copied:"Copied", copyKo:"Copy Korean",
+      copyManual:"Select it and copy by hand",
+      copyOk:"Copied — paste it into an email or a message to me.",
+      copyFail:"Couldn’t copy automatically — select the text above and copy it.",
+      warn:"I could not send that automatically — copy it below, or open it in your mail app. It reaches me either way.",
+      note:"Nothing is charged and no card is asked for. You will get a written itinerary and a price first.",
+      noteLocal:"This builds your request below — copy it, or open it in your mail app. Nothing is sent until you do.",
+      errName:"I need something to call you.",
+      errEmail:"This is where I’ll send the itinerary — check the spelling.",
+      errDate:"Pick the day you’d like to go out.",
+      errPast:"That date has already passed.",
+      errGuests:"Between 1 and 20. More than that, email me and we’ll work it out.",
+      other:"한국어"
+    },
+    ko: {
+      prepare:"요청서 만들기", send:"요청 보내기", sending:"보내는 중…",
+      copyReq:"요청서 복사", copied:"복사했습니다", copyKo:"한국어 복사",
+      copyManual:"직접 선택해서 복사해 주세요",
+      copyOk:"복사했습니다 — 메일이나 메시지에 붙여 넣으세요.",
+      copyFail:"자동 복사가 되지 않았습니다 — 위 내용을 직접 선택해서 복사해 주세요.",
+      warn:"자동 전송이 되지 않았습니다 — 아래 내용을 복사하시거나 메일 앱으로 열어 주세요. 어느 쪽이든 저에게 도착합니다.",
+      note:"결제되는 것도, 카드를 묻는 것도 없습니다. 일정표와 가격을 먼저 받아 보십니다.",
+      noteLocal:"아래에 요청서가 만들어집니다 — 복사하시거나 메일 앱으로 여세요. 누르기 전까지는 아무것도 전송되지 않습니다.",
+      errName:"성함을 알려 주세요.",
+      errEmail:"일정표를 보낼 주소입니다 — 철자를 확인해 주세요.",
+      errDate:"나가실 날짜를 골라 주세요.",
+      errPast:"이미 지난 날짜입니다.",
+      errGuests:"1명에서 20명 사이로 적어 주세요. 그보다 많으면 메일 주시면 함께 맞춰 보겠습니다.",
+      other:"English"
+    }
+  };
+  var T = RT.en;
+
+  function applyNote(){
+    formNote.textContent = FORM_ENDPOINT ? T.note : T.noteLocal;
+    if (!submitBtn.disabled) submitBtn.textContent = FORM_ENDPOINT ? T.send : T.prepare;
   }
+
+  function setLang(lang){
+    LANG = (lang === "ko") ? "ko" : "en";
+    T = RT[LANG];
+    document.documentElement.setAttribute("lang", LANG);
+    document.querySelectorAll("[data-i18n]").forEach(function(el){
+      var k = el.getAttribute("data-i18n");
+      if (!(k in EN_ORIG)) EN_ORIG[k] = el.innerHTML;
+      var html = (LANG === "ko") ? (I18N_KO[k] !== undefined ? I18N_KO[k] : EN_ORIG[k]) : EN_ORIG[k];
+      if (el.innerHTML !== html) el.innerHTML = html;
+    });
+    var yr = document.getElementById("yr"); if (yr) yr.textContent = new Date().getFullYear();
+    var se = document.getElementById("sentEmail"); if (se && lastGuestEmail) se.textContent = lastGuestEmail;
+    applyNote();
+    if (mapShow) mapShow(currentRoute);
+    langBtn.textContent = T.other;
+    langBtn.setAttribute("aria-label", LANG === "ko" ? "View this page in English" : "이 페이지를 한국어로 보기");
+    try { localStorage.setItem("mt-lang", LANG); } catch (e) {}
+  }
+
+  langBtn.addEventListener("click", function(){ setLang(LANG === "ko" ? "en" : "ko"); });
+  var saved = null;
+  try { saved = localStorage.getItem("mt-lang"); } catch (e) {}
+  setLang(saved === "ko" ? "ko" : "en");
 
   function setError(id, msg){
     var input = document.getElementById(id);
@@ -1281,23 +1592,23 @@ img{max-width:100%}
   function validate(){
     var ok = true;
     var name = document.getElementById("f-name").value.trim();
-    ok = setError("f-name", name ? "" : "I need something to call you.") && ok;
+    ok = setError("f-name", name ? "" : T.errName) && ok;
 
     var email = document.getElementById("f-email").value.trim();
     var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
-    ok = setError("f-email", emailOk ? "" : "This is where I’ll send the itinerary — check the spelling.") && ok;
+    ok = setError("f-email", emailOk ? "" : T.errEmail) && ok;
 
     var date = document.getElementById("f-date").value;
     var dateOk = !!date && date >= iso;
-    ok = setError("f-date", dateOk ? "" : (date ? "That date has already passed." : "Pick the day you’d like to go out.")) && ok;
+    ok = setError("f-date", dateOk ? "" : (date ? T.errPast : T.errDate)) && ok;
 
     var alt = document.getElementById("f-alt").value;
     var altOk = !alt || alt >= iso;
-    ok = setError("f-alt", altOk ? "" : "That date has already passed.") && ok;
+    ok = setError("f-alt", altOk ? "" : T.errPast) && ok;
 
     var g = parseInt(document.getElementById("f-guests").value, 10);
     var gOk = !isNaN(g) && g >= 1 && g <= 20;
-    ok = setError("f-guests", gOk ? "" : "Between 1 and 20. More than that, email me and we'll work it out.") && ok;
+    ok = setError("f-guests", gOk ? "" : T.errGuests) && ok;
 
     return ok;
   }
@@ -1339,7 +1650,7 @@ img{max-width:100%}
     refEl.textContent = ref;
     summary.textContent = body;
     if (problem){
-      warnEl.textContent = "I could not send that automatically — copy it below, or open it in your mail app. It reaches me either way.";
+      warnEl.textContent = T.warn;
       warnEl.hidden = false;
     } else {
       warnEl.hidden = true;
@@ -1355,7 +1666,10 @@ img{max-width:100%}
     receipt.hidden = true;
     sentRef.textContent  = ref;
     sentBody.textContent = body;
-    sentEmail.textContent = document.getElementById("f-email").value.trim();
+    lastGuestEmail = document.getElementById("f-email").value.trim();
+    // look this up fresh: a language switch replaces the paragraph that holds it
+    var se = document.getElementById("sentEmail");
+    if (se) se.textContent = lastGuestEmail;
     sent.hidden = false;
     sent.scrollIntoView({behavior: "smooth", block: "center"});
   }
@@ -1363,7 +1677,7 @@ img{max-width:100%}
   function setSending(on){
     submitBtn.disabled = on;
     submitBtn.setAttribute("aria-busy", on ? "true" : "false");
-    submitBtn.textContent = on ? "Sending…" : "Send my request";
+    submitBtn.textContent = on ? T.sending : (FORM_ENDPOINT ? T.send : T.prepare);
   }
 
   function payload(ref, body, subject){
@@ -1429,11 +1743,12 @@ img{max-width:100%}
 
   copyBtn.addEventListener("click", function(){
     copyText(summary.textContent).then(function(){
+      copyOk.textContent = T.copyOk;
       copyOk.hidden = false;
-      copyBtn.textContent = "Copied";
-      setTimeout(function(){ copyBtn.textContent = "Copy request"; }, 2000);
+      copyBtn.textContent = T.copied;
+      setTimeout(function(){ copyBtn.textContent = T.copyReq; }, 2000);
     }).catch(function(){
-      copyOk.textContent = "Couldn’t copy automatically — select the text above and copy it.";
+      copyOk.textContent = T.copyFail;
       copyOk.hidden = false;
     });
   });

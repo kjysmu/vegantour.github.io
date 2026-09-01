@@ -51,10 +51,28 @@ The email is now real. These are not:
   72 hours, under-6s free and 7–12s half price.
 - **Restaurant line-up** — researched, not visited. Check each is open and still vegan.
 
+## What is on the page
+
+- **Illustrations** on the four tour cards — drawn in the brand palette, not photographs.
+  They disappear on their own the moment you add the matching photo to `photos/`.
+- **A route map** of central Seoul, projected from real coordinates. Four buttons switch
+  which tour is drawn. Han River, Namsan and every neighbourhood sit where they actually are.
+- **English / 한국어 toggle** in the top bar. The whole page switches, and the choice is
+  remembered on that visitor's device. English stays the default, which is what Google reads.
+  Booking requests always arrive in your inbox **in English**, even from a Korean-mode guest.
+- **Mobile**: a proper menu behind the ☰ button and a booking bar fixed to the bottom of the
+  screen, which steps out of the way once the form is in view.
+- **FAQPage structured data** generated from the FAQ on the page, so Google can show the
+  questions expanded in search results. Edit an answer and the schema follows automatically.
+
 ## Editing
 
 Open `index.html` in any editor. The design tokens are the first block of CSS —
 change `--pine`, `--persimmon` or `--paper` there and the whole site follows.
+
+**Changing text**: every translatable element carries a `data-i18n="…"` attribute, and the
+Korean lives in the `I18N_KO` object near the top of the `<script>` block. If you edit an
+English sentence, edit its Korean twin by the same key, or the two languages drift apart.
 
 ## Adding photos
 Drop image files in here with these exact names. **The site checks for each file
