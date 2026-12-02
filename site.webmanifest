@@ -1,7 +1,7 @@
 {
   "name": "Manjok Tour",
   "short_name": "Manjok",
-  "description": "Take a private vegan food tour in Seoul with Keun Manjok. Explore Insadong and Itaewon by subway or share a Korean home meal. Request an itinerary and group price.",
+  "description": "Take a private food tour with vegan guides in Seoul. Explore Insadong and Itaewon by subway or share a Korean home meal. Request an itinerary and group price.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
