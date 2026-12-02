@@ -1,7 +1,7 @@
 # Manjok Tour — manjoktour website
 
 Static one-page site for **Manjok Tour (만족 투어)**, private vegan guided tours of Seoul.
-No build step, no dependencies — `index.html` is the whole site.
+GitHub Pages serves the HTML and its local illustrations, fonts and stylesheet directly.
 
 Live at: https://vegantour.github.io
 
@@ -9,7 +9,8 @@ Live at: https://vegantour.github.io
 
 | File | What it is |
 |---|---|
-| `index.html` | The entire site — HTML, CSS and JS in one file |
+| `index.html` | Bilingual content, structured data and browser interactions |
+| `assets/` | Stylesheet, responsive WebP illustrations and fonts with their licences |
 | `og.png` | Link-preview image (1200×630) for KakaoTalk, Instagram, WhatsApp, X |
 | `favicon.png` / `apple-touch-icon.png` | Browser tab and iOS home-screen icons |
 | `site.webmanifest` | Lets the site be saved to a phone home screen |
@@ -40,23 +41,19 @@ Two things worth knowing:
 There is also a hidden anti-spam field in the form. Bots that fill it in are dropped
 silently, and real guests never see it.
 
-## Placeholders that are still placeholders
+## Experiences and enquiries
 
-The email is now real. These are not:
-
-- **Prices** — `₩120,000`, `₩230,000`, `₩135,000`, `From ₩45,000`, in the page body
-  **and** in the `application/ld+json` block in `<head>`.
-- **KakaoTalk / Instagram** — `@manjoktour` in the booking sidebar and the footer.
-- **Payment and cancellation terms** in the FAQ — 30% deposit, free cancellation to
-  72 hours, under-6s free and 7–12s half price.
-- **Restaurant line-up** — researched, not visited. Check each is open and still vegan.
+The subway food tour links the food stops near Anguk and Itaewon through a transfer at Yaksu.
+The vegan Korean home meal includes an expandable sample menu. These sit alongside the four
+existing private tours. Each card selects its experience in the enquiry form. The guide supplies
+the group price, itinerary and booking terms by email.
 
 ## What is on the page
 
-- **Illustrations** on the four tour cards — drawn in the brand palette, not photographs.
-  They disappear on their own the moment you add the matching photo to `photos/`.
-- **A route map** of central Seoul, projected from real coordinates. Four buttons switch
-  which tour is drawn. Han River, Namsan and every neighbourhood sit where they actually are.
+- The subway diagram shows the stations, transfer and restaurant links. Four more route
+  controls display the walking itineraries on a map of central Seoul.
+- The home meal, subway experience and opening scene use local WebP illustrations.
+  The four city-tour cards can also display the photographs listed below.
 - **English / 한국어 toggle** in the top bar. The whole page switches, and the choice is
   remembered on that visitor's device. English stays the default, which is what Google reads.
   Booking requests always arrive in your inbox **in English**, even from a Korean-mode guest.
@@ -67,8 +64,7 @@ The email is now real. These are not:
 
 ## Editing
 
-Open `index.html` in any editor. The design tokens are the first block of CSS —
-change `--pine`, `--persimmon` or `--paper` there and the whole site follows.
+The design tokens in `assets/site.css` control colour, typography and layout.
 
 **Changing text**: every translatable element carries a `data-i18n="…"` attribute, and the
 Korean lives in the `I18N_KO` object near the top of the `<script>` block. If you edit an
