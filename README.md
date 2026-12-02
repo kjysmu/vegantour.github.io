@@ -1,7 +1,7 @@
 # Manjok Tour — manjoktour website
 
 Static one-page site for **Manjok Tour (만족 투어)**, private vegan guided tours of Seoul.
-GitHub Pages serves the HTML and its local illustrations, fonts and stylesheet directly.
+GitHub Pages serves the HTML and its locally hosted photographs, logo, fonts and stylesheet directly.
 
 Live at: https://vegantour.github.io
 
@@ -10,7 +10,7 @@ Live at: https://vegantour.github.io
 | File | What it is |
 |---|---|
 | `index.html` | Bilingual content, structured data and browser interactions |
-| `assets/` | Stylesheet, responsive WebP illustrations and fonts with their licences |
+| `assets/` | Stylesheet, bowl-and-leaf logo, responsive WebP photographs and licensed fonts |
 | `og.png` | Link-preview image (1200×630) for KakaoTalk, Instagram, WhatsApp, X |
 | `favicon.png` / `apple-touch-icon.png` | Browser tab and iOS home-screen icons |
 | `site.webmanifest` | Lets the site be saved to a phone home screen |
@@ -43,22 +43,22 @@ silently, and real guests never see it.
 
 ## Experiences and enquiries
 
-The subway food tour links the food stops near Anguk and Itaewon through a transfer at Yaksu.
-The vegan Korean home meal includes an expandable sample menu. These sit alongside the four
-existing private tours. Each card selects its experience in the enquiry form. The guide supplies
-the group price, itinerary and booking terms by email.
+The subway food tour links Anguk and Itaewon with a change at Yaksu. The vegan Korean home meal
+includes a sample menu. Four other private tours are under “Explore four more private tours.”
+Each booking link selects its experience in the form. A guest can enter an exact date or a flexible
+travel window, and can add allergies, access needs and a second date. The guide replies by email with
+the itinerary, group price and booking terms.
 
 ## What is on the page
 
 - The subway diagram shows the stations, transfer and restaurant links. Four more route
   controls display the walking itineraries on a map of central Seoul.
-- The home meal, subway experience and opening scene use local WebP illustrations.
+- The opening scene, food experiences and Korean phrase guide use real photographs. Credits and source licences are in the page footer.
   The four city-tour cards can also display the photographs listed below.
 - **English / 한국어 toggle** in the top bar. The whole page switches, and the choice is
   remembered on that visitor's device. English stays the default, which is what Google reads.
   Booking requests always arrive in your inbox **in English**, even from a Korean-mode guest.
-- **Mobile**: a proper menu behind the ☰ button and a booking bar fixed to the bottom of the
-  screen, which steps out of the way once the form is in view.
+- **Mobile**: a proper menu behind the ☰ button and a booking bar that appears after the introduction and steps aside at the form.
 - **FAQPage structured data** generated from the FAQ on the page, so Google can show the
   questions expanded in search results. Edit an answer and the schema follows automatically.
 
@@ -71,7 +71,7 @@ Korean lives in the `I18N_KO` object near the top of the `<script>` block. If yo
 English sentence, edit its Korean twin by the same key, or the two languages drift apart.
 
 ## Adding photos
-Drop image files in here with these exact names. **The site checks for each file
+Drop image files in `photos/` with these exact names. **The site checks for each file
 and only shows that slot once the file is really there** — so nothing looks broken
 while the folder is half full, and nothing needs editing in `index.html`.
 
@@ -90,7 +90,7 @@ Landscape, roughly 16:10. Anything close works — the site crops to fit.
 
 | File | Appears on |
 |---|---|
-| `guide.jpg` | Your guide section — it replaces the green 만 square |
+| `guide.jpg` | Your guide section, next to the guide’s introduction |
 
 Portrait orientation, roughly 4:5. This is the single most valuable photo on the
 site: people book a person, not a company.
@@ -114,29 +114,9 @@ Landscape, roughly 3:2.
 If you change what a photo shows, update its `alt` text in `index.html` too —
 that is what a blind visitor hears and what Google reads.
 
-## A shot list worth working through
+## Published photography
 
-1. **You, outdoors, mid-gesture** — pointing something out in Bukchon or ordering
-   at a counter. Not a posed headshot. This one photo does more than the other ten.
-2. **A whole table from directly above** — every small dish visible. This is the
-   image that answers "but what would I actually eat?"
-3. **Hands** — holding a skewer, pouring tea, splitting a dumpling. Close, warm.
-4. **An empty hanok lane in morning light** — quiet, no crowd. Sells the pace of
-   the tour more than a packed palace shot does.
-5. **The guard changing at Gwanghwamun** — the one classic postcard image, so people
-   recognise what they're buying.
-6. **A temple-food course, seated, from eye level** — restrained, elegant, unmistakably
-   not a salad.
-7. **The city from Namsan at dusk** — the closing image of the day.
-8. **Guests eating and laughing** — only with their explicit permission, and never a
-   recognisable face without it.
-
-## Before uploading
-
-- Save as JPG, about 2000px on the long edge, under 300 KB each. Hotel wifi is slow
-  and a slow site loses bookings.
-- Shoot horizontal for everything except your portrait.
-- Use photos you took yourself. Stock imagery of Seoul reads as stock imagery, and it
-  quietly contradicts the whole promise of the site — that a real person who knows
-  these places is taking you there.
-
+The opening photograph shows a temple-food table in Insadong. The two food experiences use a
+street in Bukchon and a home-style bowl of mountain-vegetable bibimbap. The ordering phrases
+are accompanied by a pepper stall at Gyeongdong Market. The footer’s Photo credits panel links
+each original, photographer and licence. Keep the attributions with copies and adaptations.
