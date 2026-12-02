@@ -1,13 +1,22 @@
 {
   "name": "Manjok Tour",
   "short_name": "Manjok",
-  "description": "Private vegan tours of Seoul",
+  "description": "Explore Seoul with a local vegan guide. Ride the subway to plant-based restaurants, share a Korean home-style meal, or walk the palace lanes on a private tour.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F2F5EC",
-  "theme_color": "#2C6B41",
+  "background_color": "#faf8f0",
+  "theme_color": "#1c4233",
   "icons": [
-    { "src": "favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
   ]
 }
